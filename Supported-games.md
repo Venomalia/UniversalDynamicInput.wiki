@@ -1,5 +1,12 @@
 PAL, NTSC-U and NTSC-J versions are supported.
 
+##Content
+- [Gamecube](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-games#gamecube)
+- [Wii](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-games#wii)
+- [Wii Channels](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-games#wii-channel)
+- [Wii Ware](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-games#wii-ware)
+- [Virtual Console](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-games#virtual-console)
+
 ### Gamecube
 - Baten Kaitos Eternal Wings
 - Beyond Good & Evil
@@ -108,7 +115,7 @@ PAL, NTSC-U and NTSC-J versions are supported.
 - Zelda Skyward Sword
 - Zelda Twilight Princess
 
-### Wii Channel
+### Wii Channels
 - Mii Channel 
 - WiiMenu
 
