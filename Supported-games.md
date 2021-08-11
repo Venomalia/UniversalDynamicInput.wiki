@@ -1,13 +1,13 @@
 PAL, NTSC-U and NTSC-J versions are supported.
 
-##Content
+### Content
 - [Gamecube](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-games#gamecube)
 - [Wii](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-games#wii)
 - [Wii Channels](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-games#wii-channel)
 - [Wii Ware](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-games#wii-ware)
 - [Virtual Console](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-games#virtual-console)
 
-### Gamecube
+## Gamecube
 - Baten Kaitos Eternal Wings
 - Beyond Good & Evil
 - Chibi-Robo
@@ -66,7 +66,7 @@ PAL, NTSC-U and NTSC-J versions are supported.
 - Zelda Twilight Princess
 - Zelda Wind Waker
 
-### Wii
+## Wii
 - Animal Crossing Wii
 - Beat the Beat
 - Boom Street / Fortune Street
@@ -115,16 +115,16 @@ PAL, NTSC-U and NTSC-J versions are supported.
 - Zelda Skyward Sword
 - Zelda Twilight Princess
 
-### Wii Channels
+## Wii Channels
 - Mii Channel 
 - WiiMenu
 
-### Wii Ware
+## Wii Ware
 - Bomberman Blast
 - Excite Truck
 - FAST Racing League
 
-### Virtual Console
+## Virtual Console
 - Mario Party 2
 - Paper Mario
 - Pokémon Snap
