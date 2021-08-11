@@ -1,6 +1,6 @@
 
 - **DInput/0/Keyboard Mouse** - Keyboard and Mouse.
-- **XInput/0/Gamepad** - XInput like Xbox360, Xbox One or Xbox Series X changeable to [DualShock](https://github.com/Venomalia/UniversalDynamicInput#DevicesTextureChanger).
+- **XInput/0/Gamepad** - XInput like Xbox360, Xbox One or Xbox Series X changeable to [DualShock](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-Inputs-Devices#devicestexturechanger).
 - **Bluetooth/0/Wii Remote** - Connect Wii Remotes for Emulated Controllers.
 - **DSUClient/0/BetterJoy** - Switch Pro controller, required [BetterJoy](https://github.com/Davidobot/BetterJoy).
 - **DSUClient/1/BetterJoy** - Switch Joy-con, required [BetterJoy](https://github.com/Davidobot/BetterJoy).
@@ -10,5 +10,11 @@
 - **DInput/0/Wireless Controller** - DualShock4
 - **DInput/0/USB GamePad** - General DInput
 
-### DevicesTextureChanger
+### DSUClient
+If you use **BetterJoy**, **DS4Windows** or any other **DSUClient** you have to name them correctly.
+
+Enter `Controller Settings` > `alternative input sources` Use the name "DualShock4" or "BetterJoy" for Switch controllers.
+
+## DevicesTextureChanger
 With the **DevicesTextureChanger.bat** in **#DefaultDevices** you can exchange certain devices.
+- Changes XInput to DualShock4.
