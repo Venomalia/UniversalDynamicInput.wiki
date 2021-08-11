@@ -3,3 +3,6 @@
 - [Problem-solving](https://github.com/Venomalia/UniversalDynamicInput/wiki/Problem-solving)
 - [Supported games](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-games)
 - [Supported Inputs-Devices](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-Inputs-Devices)
+
+***
+### [Back to main](https://github.com/Venomalia/UniversalDynamicInput#universal-dynamic-input)
