@@ -1,9 +1,9 @@
-# UniversalDynamicInput Pack Style & Licensing.
-If you contribute to this project, you agree that your contribution will be licensed under CC BY 4.0.
 This guide is intended for users who want to contribute to this project. It describes how a pack must be designed and formatted to fit this project.
 
-## Pack format
+## Licensing.
+If you contribute to this project, you agree that your contribution will be licensed under CC BY 4.0.
 
+## Pack format
 ```
 \__ <PACKAGE NAME>
    \__ _gameids
