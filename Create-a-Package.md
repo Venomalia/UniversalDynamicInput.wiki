@@ -1,7 +1,9 @@
 This guide is intended for users who want to create their own package
 
 ## Create
+
 1. [Dump the textures with Dolphin](https://github.com/Venomalia/UniversalDynamicInput/wiki/Dumping-Textures).
+
 1. Increase the size of the textures.
    - normally 400% for GC games and by 200% for Wii games.
    - nearest neighbor should be used as filter.
