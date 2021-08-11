@@ -10,7 +10,7 @@
   - portebel mode (portable.txt), `DolphinDirectory` `\User\Load`
 - Open Dolphin, enter Graphics > Advanced tab > Check `Load Custom Textures`.
 
-As soon as you start a [supported game](https://github.com/Venomalia/UniversalDynamicInput/blob/master/Games.md), Dolphin should generate and load the textures.
+As soon as you start a [supported game](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-games), Dolphin should generate and load the textures.
 
 ## Linux:
 Not supported.
