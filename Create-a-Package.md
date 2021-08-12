@@ -14,8 +14,8 @@ The following steps will probably be complicated at first. But once you get used
 1. export the pack under `File` > `Export Dolphin Output to Location...`
 1. open the exported **output.json** with any editor and set the **generated_folder_name** to `#Generated_` plus the name of the package.
 1. add the content of one of the `#Assets\host_controls_<Style>.json` above the **output.json**
-1. add a `_gameids` folder to your package and 
-1. create a empty `<GAMEID>.txt` in `_gameids` folder.
+1. Create an empty `_gameids` folder in your package
+1. create an empty `<GAMEID>.txt` in `_gameids` folder.
 1. you should rename the `output.json` to `output_<STYLE>.json`
 1. now you can test it.
 ### when your pack is ready you can [contribute](https://github.com/Venomalia/UniversalDynamicInput/wiki/Contributing) it to this project.
