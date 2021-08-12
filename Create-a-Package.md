@@ -19,3 +19,15 @@ The following steps will probably be complicated at first. But once you get used
 1. you should rename the `output.json` to `output_<STYLE>.json`
 1. now you can test it.
 ### when your pack is ready you can [contribute](https://github.com/Venomalia/UniversalDynamicInput/wiki/Contributing) it to this project.
+
+
+## Templates
+### host_controls_<Style>.json 
+- are available for many styles and contain the host_controls information which links the exchange textures.
+
+### host_controls_<Style>_Pressed.json
+- they are only available for Defaultstyle and Flat they swap the textures with the pressed version.
+- The sticks directions are exchanged with the [neutral](https://github.com/Venomalia/UniversalDynamicInput/blob/main/%23DefaultDevices/Switch_Joy-Con/Defaultstyle_Pressed/Left%20Stick.png) version.
+- The Dpad direction up and right are exchanged with the [neutral](https://github.com/Venomalia/UniversalDynamicInput/blob/main/%23DefaultDevices/Switch_Pro%20Controller/Defaultstyle_Pressed/Pad.png) version.
+- The Dpad direction down are exchanged with the [up & down](https://github.com/Venomalia/UniversalDynamicInput/blob/main/%23DefaultDevices/Switch_Pro%20Controller/Defaultstyle_Pressed/Pad%20NS.png) variant.
+- The Dpad direction left are exchanged with the [left & right](https://github.com/Venomalia/UniversalDynamicInput/blob/main/%23DefaultDevices/Switch_Pro%20Controller/Defaultstyle_Pressed/Pad%20EW.png) variant
