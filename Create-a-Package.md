@@ -12,6 +12,7 @@ The following steps will probably be complicated at first. But once you get used
 1. create the base package with [DolphinDynamicInputTextureCreator](https://github.com/Venomalia/DolphinDynamicInputTextureCreator/releases).
 1. open the exported **output.json** with any editor and set the **generated_folder_name** to `#Generated_` plus the name of the package.
 1. add the content of one of the `#Assets\host_controls_<Style>.json` above the **output.json**
+   - You should choose the style that suits the keys best.
 1. Create an empty `_gameids` folder in your package
 1. create an empty `<GAMEID>.txt` in `_gameids` folder.
 1. you should rename the `output.json` to `output_<STYLE>.json`
