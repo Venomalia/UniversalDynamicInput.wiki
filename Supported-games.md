@@ -1,4 +1,4 @@
-PAL, NTSC-U and NTSC-J versions are supported.
+The most packages are version neutral and support the **PAL**, **NTSC-U** and **NTSC-J** version of the game.
 
 ### Content
 - [Gamecube](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-games#gamecube)
