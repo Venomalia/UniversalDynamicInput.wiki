@@ -12,6 +12,9 @@
 
 As soon as you start a [supported game](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-games), Dolphin should generate and load the textures.
 
+### clone 
+it is also possible to clone this repository to `Load/DynamicInputTextures`
+
 ## Linux:
 Not supported.
 ## MacOS:
