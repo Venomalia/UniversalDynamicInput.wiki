@@ -1,7 +1,7 @@
 ## Windows:
 ### Requires
 - Dolphin 5.0-13603 or [newer](https://de.dolphin-emu.org/download/).
-- The last [release](https://github.com/Venomalia/UniversalDynamicInput/releases).
+- The last [release](https://github.com/Venomalia/UniversalDynamicInput/releases) of UniversalDynamicInput.
 - at least one [Supported game](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-games)
 - at least one [Supported Device](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-Inputs-Devices)
 ### Installation
