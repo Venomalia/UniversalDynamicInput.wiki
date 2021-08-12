@@ -4,7 +4,7 @@
 - **XInput/0/Gamepad**
   > **XInput** like Xbox360, Xbox One or Xbox Series X. changeable to [DualShock](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-Inputs-Devices#devicestexturechanger).
 - **Bluetooth/0/Wii Remote**
-  > Connect **Wii Remotes** with Emulated Controllers.
+  > Connect a Real **Wii Remote** with [Emulated Controllers](https://wiki.dolphin-emu.org/index.php?title=Configuring_Controllers#Real_Wii_Remote).
 - **DSUClient/0/BetterJoy**
   > **Switch Pro controller**, required [BetterJoy](https://github.com/Davidobot/BetterJoy).
 - **DSUClient/1/BetterJoy**
