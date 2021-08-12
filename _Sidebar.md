@@ -1,4 +1,4 @@
-### Wiki
+### [Wiki](https://github.com/Venomalia/UniversalDynamicInput/wiki)
 - [Installation](https://github.com/Venomalia/UniversalDynamicInput/wiki/Installation)
 - [Problem-solving](https://github.com/Venomalia/UniversalDynamicInput/wiki/Problem-solving)
 - [Supported games](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-games)
