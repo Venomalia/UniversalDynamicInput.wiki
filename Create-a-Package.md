@@ -1,10 +1,12 @@
-This guide is intended for users who want to create their own package
+This guide is intended for users who want to create their own package.
+
+The following steps will probably be complicated at first. But once you get used to it, it will only take a few minutes.
 
 ## Create
 
 1. [Dump the textures with Dolphin](https://github.com/Venomalia/UniversalDynamicInput/wiki/Dumping-Textures).
 
-1. Increase the size of the textures.
+1. Increase the size of the textures. _This is **optional** but too small textures look very blurry_.
    - normally 400% for GC games and by 200% for Wii games.
    - nearest neighbor should be used as filter.
 1. create the base package with [DolphinDynamicInputTextureCreator](https://github.com/Venomalia/DolphinDynamicInputTextureCreator/releases).
@@ -15,4 +17,5 @@ This guide is intended for users who want to create their own package
 1. add a `_gameids` folder to your package and 
 1. create a empty `<GAMEID>.txt` in `_gameids` folder.
 1. you should rename the `output.json` to `output_<STYLE>.json`
-1. [now you can contribute the package](https://github.com/Venomalia/UniversalDynamicInput/wiki/Contributing).
+1. now you can test it.
+### when your pack is ready you can [contribute](https://github.com/Venomalia/UniversalDynamicInput/wiki/Contributing) it to this project.
