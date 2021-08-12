@@ -10,7 +10,6 @@ The following steps will probably be complicated at first. But once you get used
    - normally 400% for GC games and by 200% for Wii games.
    - nearest neighbor should be used as filter.
 1. create the base package with [DolphinDynamicInputTextureCreator](https://github.com/Venomalia/DolphinDynamicInputTextureCreator/releases).
-   - open the `#Assets\Pack Template.json` this makes it a little bit easier.
 1. export the pack under `File` > `Export Dolphin Output to Location...`
 1. open the exported **output.json** with any editor and set the **generated_folder_name** to `#Generated_` plus the name of the package.
 1. add the content of one of the `#Assets\host_controls_<Style>.json` above the **output.json**
