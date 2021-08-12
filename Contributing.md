@@ -10,6 +10,7 @@ If you contribute to this project, you agree that your contribution will be lice
    \__ unuse
    \__ <CUSTOM STYLE>
 ```
+- ###### [Example](https://github.com/Venomalia/UniversalDynamicInput/tree/main/Mario%20Party%202)
 ## Package name
 `<NAME>_<VERSION>`
 - `<NAME>` = Title of the game in english.
