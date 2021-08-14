@@ -1,4 +1,4 @@
-This is a tutorial to show you how to create a Dynamic Input Texture package for Dolphin Emulator based on Universal Dynamic Input, it is intended for users who want to create their own package.
+This is a tutorial to show you how to create a Dynamic Input Texture package for Dolphin Emulator based on Universal Dynamic Input, it is intended for users who want to create their own packages and [contribute](https://github.com/Venomalia/UniversalDynamicInput/wiki/Contributing) them to the project.
 
 The following steps will probably be complicated at first. But once you get used to it, it will only take a few minutes.
 
