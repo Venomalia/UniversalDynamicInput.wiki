@@ -13,7 +13,7 @@ Unlike traditional custom button packs, you can change the control settings at a
 - [Create a Package](https://github.com/Venomalia/UniversalDynamicInput/wiki/Create-a-Package)
 
 ## Goal
-We try to support as many games and input devices as possible. Creating a single package is relatively quick, but supporting all of Dolphin's games takes a lot of time and work and is not achievable for a single person, so anyone who wants can [contribute](https://github.com/Venomalia/UniversalDynamicInput/wiki/Contributing) to this project.
+We try to support as many games and input devices as possible. Creating a single package is relatively quick, but supporting all of Dolphin's games takes a lot of time and work and is not achievable for a single person, so anyone who wants can [contribute](https://github.com/Venomalia/UniversalDynamicInput/wiki/Create-a-Package) to this project.
 
 ## Contact
 - Visit the Community [Discord](https://discord.gg/vEQYMPxgSR) to see what the community is working on or to provide feedback.
