@@ -1,8 +1,17 @@
 ## Known Issues
+#### General issues 
 - [InputSyntax]( https://wiki.dolphin-emu.org/index.php?title=Input_Syntax) are not supported, like **`` `button A`&`button B` ``**.
 - Sticks, Dpad and motion controls are incomplete and currently difficult to implement with Dynamic Input Textures.
-- Controls based on **text** can not be changed, affected are:
-Mario Sunshine, Mario Kart Wii, F-Zero GX, Super Mario Galaxy1&2 and many more.
+
+#### Games specific Issues
+- **Kirby Air Ride**: A button must be symmetrical
+- **Chibi robo**: the start button texture is also used as a pointer in the control menu.
+- Controls based on **text** can not be changed.
+  > Mario Sunshine, Mario Kart Wii, F-Zero GX, Super Mario Galaxy1&2 and many more.
+- buttons that are divided into several textures.
+  > Star Fox Adventures: HUD and many n64 games
+- some games use filters that make it difficult to provide optimal exchange graphics
+  > FFCC Crystal Bearers, FIFA 15, Pikmin2
 
 ## Problem solving
 ### Dolphin closes when I try to start my game.
