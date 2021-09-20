@@ -58,6 +58,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Super Monkey Ball 2
 - Super Smash Bros Melee
 - Tales of Symphonia
+- The Sims
 - Viewtiful Joe
 - WarioWare Inc
 - Zelda Collector's Edition
@@ -75,6 +76,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - DK Country Returns
 - Donkey Kong Jet Race
 - Dragon Ball Revenge of King Piccolo
+- Excite Truck
 - FFCC Crystal Bearers
 - FIFA 15 Legacy Edition
 - Fire Emblem Radiant Dawn
@@ -100,6 +102,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Rune Factory Frontier
 - Rune Factory Tides of Destiny
 - Sin and Punishment 2
+- Spider-Man Shattered Dimensions
 - Sonic and the Black Knight
 - Sonic Colours
 - Super Mario Galaxy 1
@@ -121,8 +124,8 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 
 ## Wii Ware
 - Bomberman Blast
-- Excite Truck
 - FAST Racing League
+- Jett Rocket
 
 ## Virtual Console
 - Mario Party 2
