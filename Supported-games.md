@@ -69,8 +69,8 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 
 ## Wii
 - Animal Crossing Wii
-- Beat the Beat
-- Boom Street / Fortune Street
+- Beat the Beat: Rhythm Paradise
+- Boom Street
 - Castlevania Judgment
 - Dokapon Kingdom
 - DK Country Returns
@@ -80,6 +80,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - FFCC Crystal Bearers
 - FIFA 15 Legacy Edition
 - Fire Emblem Radiant Dawn
+- Fortune Street
 - Fragile Dreams
 - Kirby's Return to Dreamland
 - Mario Kart Wii
@@ -99,6 +100,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Punch Out
 - Rayman Raving Rabbids
 - Rayman Raving Rabbids 2
+- Rhythm Heaven Fever
 - Rune Factory Frontier
 - Rune Factory Tides of Destiny
 - Sin and Punishment 2
