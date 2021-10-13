@@ -10,7 +10,7 @@
 - **DSUClient/1/BetterJoy**
   > **Switch Joy-con**, required [BetterJoy](https://github.com/Davidobot/BetterJoy).
 - **DSUClient/0/DualShock4**
-  > **DualShock4** required [DS4windows](https://github.com/Jays2Kings/DS4Windows).
+  > **DualShock4** required [DS4windows](https://github.com/Ryochan7/DS4Windows).
 - **DInput/0/Bluetooth LE...**
   > **Xbox series x** via bluetooth
 - **DInput/0/Wireless Gamepad**
