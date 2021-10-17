@@ -1,13 +1,13 @@
-The most packages are version neutral and support the **PAL**, **NTSC-U** and **NTSC-J** version of the game.
+The most packages are version neutral and support the **PAL**, **NTSC-U** and **NTSC-J** versions of the game.
 
-### Content
-- [Gamecube](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-games#gamecube)
-- [Wii](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-games#wii)
-- [Wii Channels](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-games#wii-channel)
-- [Wii Ware](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-games#wii-ware)
-- [Virtual Console](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-games#virtual-console)
+### Contents
+- [GameCube](#gamecube)
+- [Wii](#wii)
+- [Wii Channels](#wii-channels)
+- [WiiWare](#wiiware)
+- [Virtual Console](#virtual-console)
 
-## Gamecube
+## GameCube
 - Baten Kaitos Eternal Wings
 - Beyond Good & Evil
 - Chibi-Robo
@@ -124,7 +124,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Mii Channel 
 - WiiMenu
 
-## Wii Ware
+## WiiWare
 - Bomberman Blast
 - FAST Racing League
 - Jett Rocket
