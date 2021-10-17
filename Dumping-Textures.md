@@ -10,4 +10,4 @@ to submit textures or create a pack you must generate the textures with dolphin.
 ### Sort the textures
 for DynamicInput pack only textures with one or more buttons, GameCube controller, Wii Remote and any accessories on them are needed.
 
-if the game uses buttons without transparency, you should also look for white textures in the same size that are used as overlays.
+if the game uses buttons without transparency, you should also look for white textures in the same size that are used as overlays. [example](https://github.com/Venomalia/UniversalDynamicInput/blob/main/The%20Simpsons/tex1_512x256_c32b9b87c60fca5c_0.png)
