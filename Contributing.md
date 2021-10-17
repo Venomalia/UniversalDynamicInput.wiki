@@ -1,7 +1,7 @@
 This guide is intended for users who want to contribute to this project. It describes how a pack must be designed and formatted to fit this project.
 
 ## Licensing.
-If you contribute to this project, you agree that your contribution will be licensed under CC BY 4.0.
+If you contribute to this project, you agree that your contribution will be licensed under CC0.
 
 ## Pack format
 ```
