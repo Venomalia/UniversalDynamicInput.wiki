@@ -4,8 +4,9 @@
 - **evdev/0/Microsoft X-Box 360 pad**
 - **evdev/0/Microsoft X-Box One S pad**
 - **evdev/0/Sony Interactive Entertainment Wireless Controller**
+  > **DualShock4** wired.
 - **evdev/0/Wireless Controller**
-  > **DualShock4**.
+  > **DualShock4** via bluetooth.
 - **DSUClient/0/BetterJoy**
   > **Switch Pro controller**.
 - **DSUClient/1/BetterJoy**
@@ -14,6 +15,6 @@
   > **DualShock4**.
 
 ### DSUClient
-If you use **BetterJoy**, **DS4Windows** or any other **DSUClient** you have to name them correctly.
+If you use **ds4drv** or any other **DSUClient** you have to name them correctly.
 
-Enter `Controller Settings` > `alternative input sources` Use the name "DualShock4" or "BetterJoy" for Switch controllers.
+Enter `Controller Settings` > `Alternate Input Sources`. Use the name "DualShock4" or "BetterJoy" for Switch controllers.
