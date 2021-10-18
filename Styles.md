@@ -15,7 +15,7 @@
 |<img src="https://github.com/Venomalia/UniversalDynamicInput/blob/main/%23DefaultDevices/XBOX%20ONE/Defaultstyle/Button%20A.png" width="80"/>| <img src="https://github.com/Venomalia/UniversalDynamicInput/blob/main/%23DefaultDevices/XBOX%20ONE/Defaultstyle_Pressed/Button%20A.png" width="80"/>|<img src="https://github.com/Venomalia/UniversalDynamicInput/blob/main/%23DefaultDevices/XBOX%20ONE/Flat/Button%20A.png" width="80"/>|<img src="https://github.com/Venomalia/UniversalDynamicInput/blob/main/%23DefaultDevices/XBOX%20ONE/Flat_Pressed/Button%20A.png" width="80"/>| <img src="https://github.com/Venomalia/UniversalDynamicInput/blob/main/%23DefaultDevices/XBOX%20ONE/Simple-Default/Button%20A.png" width="80"/>|<img src="https://github.com/Venomalia/UniversalDynamicInput/blob/main/%23DefaultDevices/XBOX%20ONE/Text-Default/Button%20A.png" width="80"/>|<img src="https://github.com/Venomalia/UniversalDynamicInput/blob/main/%23DefaultDevices/XBOX%20ONE/Text-Outlines/Button%20A.png" width="80"/>|
 
 ## Style templates
-The templates are located in [DynamicInputTextures\#Assets](https://github.com/Venomalia/UniversalDynamicInput/tree/main/%23Assets), they are a main part of every pack.
+The templates are located in [DynamicInputTextures/#Assets](https://github.com/Venomalia/UniversalDynamicInput/tree/main/%23Assets), they are a main part of every pack.
 ### UniversalDIT_`<Style Name>`.json
    > are the standard versions and should normally be used.
 ### UniversalDIT_Mirror_`<Style Name>`.json
