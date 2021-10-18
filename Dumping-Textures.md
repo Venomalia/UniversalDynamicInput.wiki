@@ -1,4 +1,4 @@
-to submit textures or create a pack you must generate the textures with dolphin.
+to [submit](https://github.com/Venomalia/UniversalDynamicInput/issues/new/choose) textures or [create a pack](https://github.com/Venomalia/UniversalDynamicInput/wiki/Create-a-Package) you must generate the textures with dolphin.
 
 ### dump textures with Dolphin
 - open the **Graphics** configuration, click on the **Advanced** tab, and check **Dump Textures**.
