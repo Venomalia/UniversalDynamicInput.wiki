@@ -6,7 +6,7 @@ If you contribute to this project, you agree that your contribution will be lice
 ## Pack format
 ```
 \__ <PACKAGE NAME>
-   \__ _gameids
+   \__ GameID
    \__ unuse
    \__ <CUSTOM STYLE>
 ```
@@ -17,14 +17,14 @@ If you contribute to this project, you agree that your contribution will be lice
 - `<VERSION>` = if it is for a specific version, it must be added to the name.
 
 #### JSON files go here
-`output_<STYLE>.json`
+`UniversalDIT_<STYLE>.json`
 - `<STYLE>` = the name of the used style.
 - the section `generated_folder_name` should be `#Generated_<PACKAGE NAME>`
 
 #### JPG files go here
 all base textures that should be exchanged are here
 
-## _gameids 
+## GameID
 This folder must exist with at least an empty `<GAMEID>.txt` in it
 
 ## unuse
