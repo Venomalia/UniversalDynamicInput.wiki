@@ -9,13 +9,12 @@ The following steps will probably be complicated at first. But once you get used
 1. Increase the size of the textures. _This is **optional** but too small textures look very blurry_.
    - normally 400% for GC games and by 200% for Wii games.
    - nearest neighbor should be used as filter.
-1. create the base package with [DolphinDynamicInputTextureCreator](https://github.com/Venomalia/DolphinDynamicInputTextureCreator/releases).
-1. open the exported **output.json** with any editor and set the **generated_folder_name** to `#Generated_` plus the name of the package.
-1. add the content of one of the `#Assets\host_controls_<Style>.json` above the **output.json**
-   - You should choose the style that suits the keys best.
-1. Create an empty `_gameids` folder in your package
-1. create an empty `<GAMEID>.txt` in `_gameids` folder.
-1. you should rename the `output.json` to `output_<STYLE>.json`
+1. create the package with the [DolphinDynamicInputTextureCreator](https://github.com/Venomalia/DolphinDynamicInputTextureCreator/releases).
+   1. Import a `UniversalDIT_<Style>.json` template.
+   2. add the textures that correspond to the style.
+   3. add the replacement regions for the buttons.
+   1. adjust the metadata.
+   1. Export the package.
 1. now you can test it.
 ### when your pack is ready you can [contribute](https://github.com/Venomalia/UniversalDynamicInput/wiki/Contributing) it to this project.
 
