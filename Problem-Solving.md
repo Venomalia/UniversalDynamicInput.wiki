@@ -13,20 +13,23 @@
 - Some games use filters that make it difficult to provide optimal exchange graphics
   > FFCC Crystal Bearers, FIFA 15, Pikmin2
 
-## Problem Solving
+## Troubleshooting
 ### Dolphin closes when I try to start my game.
 > Probably the pack is faulty, [report the pack](https://github.com/Venomalia/UniversalDynamicInput/issues/new/choose) with the controller used.
 
-### I See ? Buttons.
+### I See `?` Buttons.
 > This means that your controller is not recognised or the button cannot be assigned.
 - [InputSyntax]( https://wiki.dolphin-emu.org/index.php?title=Input_Syntax) is not possible, only individual buttons are recognised.
 - The controller is not **port_1** for GC or **Wiimote_1** for Wii? Check Controller settings.
-- If you use BetterJoy, DS4Windows or any other **DSUClient** you have to name them [correctly](https://github.com/Venomalia/UniversalDynamicInput/wiki/Windows-Supported-Input-Devices#dsuclient).
-- Your device is not [supported](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-Input-Devices)?
+- If you use BetterJoy, DS4Windows or any other **DSUClient** you have to name them [correctly](../wiki/Windows-Supported-Input-Devices#dsuclient).
+- Your device is not [supported](../wiki/Supported-Input-Devices)?
 - You have several controllers? Currently only the first one is supported! Use **"XInput_0_Gamepad"** not **"XInput_1_Gamepad"**
 
 ### I do not see any changes.
 - Is the game [supported](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-Games)?
-- Are you using Dolphin 5.0-13603 or [newer](https://dolphin-emu.org/download/)? (5.0-15214 or newer for Linux)
+- Is your device [supported](../wiki/Supported-Input-Devices)?
+- Are you using Dolphin **5.0-15214** or [newer](https://de.dolphin-emu.org/download/)?
 - Are custom textures active? Open Dolphin, enter `Graphics` > `Advanced` tab > Check **`Load Custom Textures`**.
 - Is everything installed [correctly](https://github.com/Venomalia/UniversalDynamicInput/wiki/Installation)?
+
+### [Contact us](../wiki#contact) if you can't find the problem.
