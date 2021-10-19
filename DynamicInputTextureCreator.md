@@ -5,7 +5,7 @@ in this section all the functions needed to create a simple package for Universa
 
 ## Getting Started
 - first of all you need this version of the [DolphinDynamicInputTextureCreator](https://github.com/Venomalia/DolphinDynamicInputTextureCreator/releases) tool. Extract the zip to `DynamicInputTextures\#Assets` or a directory of your choosing.
-- you need the [texture dumps](/Dumping-Textures) for the respective game.
+- you need the [texture dumps](../wiki/Dumping-Textures) for the respective game.
 now everything should be ready to start.
 
 # Steps
@@ -17,7 +17,7 @@ now everything should be ready to start.
 1. [Export to Dolphin](#export-to-dolphin)
 
 ## Choose the Style
-1. Choose the [style](/Styles) that best fits your texture dumps, you can find an overview [here](/Styles#styles-preview).
+1. Choose the [style](../wiki/Styles) that best fits your texture dumps, you can find an overview [here](../wiki/Styles#styles-preview).
    > If 1 style does not fit all your textures, you have to divide them into groups and repeat this guid for each group.
 2. Start the tool and navigate to `File` > `Import from Dolphin pack...` and open the template `UniversalDIT_<Style>.json` that you want to use for your pack.
    > if the texture dumps are upside down, use the templates with `Mirror` in the name.
@@ -82,7 +82,7 @@ the metadata should look like this.
 - **Output json name**
    > should be identical to the used template `UniversalDIT_<Style>`
 - **Generated folder name**
-   > starts with "#Generated_" followed by the [`<PACK NAME>`](/Pack-Format#package-name-folder).
+   > starts with "#Generated_" followed by the [`<PACK NAME>`](../wiki/Pack-Format#package-name-folder).
 - **Game ID**
    > Right click the game in the game list in dolphin, `properties` > `info` tab > `Game ID:`.
    > the ID is usually 6 digits long, typically we need the first 3 digits to recognize the packet correctly.
@@ -90,4 +90,4 @@ the metadata should look like this.
 ## Export to Dolphin
 the package is now almost ready and only needs to be exported.
 1. Navigate to `File` > `Export as Dolphin pack...`.
-1. as save location you should use `Load/DynamicInputTextures/` [`<PACK NAME>`](/Pack-Format#package-name-folder).
+1. as save location you should use `Load/DynamicInputTextures/` [`<PACK NAME>`](../wiki/Pack-Format#package-name-folder).
