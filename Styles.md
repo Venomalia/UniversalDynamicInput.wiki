@@ -36,4 +36,4 @@ The templates are located in [DynamicInputTextures/#Assets](https://github.com/V
 
 ## Custom styles
 are only intended for the respective pack and are not based on any template.
-you can find the details [here](https://github.com/Venomalia/UniversalDynamicInput/wiki/Pack-Format#custom-style-folder).
+you can find the details [here](../wiki/Pack-Format#custom-style-folder).
