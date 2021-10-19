@@ -1,31 +1,14 @@
-This is a tutorial to show you how to create a Dynamic Input Texture package for Dolphin Emulator based on Universal Dynamic Input, it is intended for users who want to create their own packages and [contribute](https://github.com/Venomalia/UniversalDynamicInput/wiki/Contributing) them to the project.
+This is a tutorial to show you how to create a Dynamic Input Texture package for Dolphin Emulator based on Universal Dynamic Input, it is intended for users who want to create their own packages and [contribute](../wiki/Contributing) them to the project.
 
 The following steps will probably be complicated at first. But once you get used to it, it will only take a few minutes.
 
 ## Create
 
-1. [Dump the textures with Dolphin](https://github.com/Venomalia/UniversalDynamicInput/wiki/Dumping-Textures).
+1. [Dump the textures with Dolphin](../wiki/Dumping-Textures).
 
 1. Increase the size of the textures. _This is **optional** but too small textures look very blurry_.
    - normally 400% for GC games and by 200% for Wii games.
    - nearest neighbor should be used as filter.
-1. create the package with the [DolphinDynamicInputTextureCreator](https://github.com/Venomalia/DolphinDynamicInputTextureCreator/releases).
-   1. Import a `UniversalDIT_<Style>.json` template.
-   2. add the textures that correspond to the style.
-   3. add the replacement regions for the buttons.
-   1. adjust the metadata.
-   1. Export the package.
-1. now you can test it.
-### when your pack is ready you can [contribute](https://github.com/Venomalia/UniversalDynamicInput/wiki/Contributing) it to this project.
-
-
-## Templates
-### host_controls_<Style>.json 
-- are available for many styles and contain the host_controls information which links the exchange textures.
-
-### host_controls_<Style>_Pressed.json
-- they are only available for Defaultstyle and Flat they swap the textures with the pressed version.
-- The sticks directions are exchanged with the [neutral](https://github.com/Venomalia/UniversalDynamicInput/blob/main/%23DefaultDevices/Switch_Joy-Con/Defaultstyle_Pressed/Left%20Stick.png) version.
-- The Dpad direction up and right are exchanged with the [neutral](https://github.com/Venomalia/UniversalDynamicInput/blob/main/%23DefaultDevices/Switch_Pro%20Controller/Defaultstyle_Pressed/Pad.png) version.
-- The Dpad direction down are exchanged with the [up & down](https://github.com/Venomalia/UniversalDynamicInput/blob/main/%23DefaultDevices/Switch_Pro%20Controller/Defaultstyle_Pressed/Pad%20NS.png) variant.
-- The Dpad direction left are exchanged with the [left & right](https://github.com/Venomalia/UniversalDynamicInput/blob/main/%23DefaultDevices/Switch_Pro%20Controller/Defaultstyle_Pressed/Pad%20EW.png) variant
+1. create the package with the [DolphinDynamicInputTextureCreator](../wiki/DynamicInputTextureCreator).
+1. now you can test the pack and if necessary adjust it further.
+1. when your pack is ready you can [contribute](../wiki/Contributing) it to this project.
