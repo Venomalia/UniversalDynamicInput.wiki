@@ -10,6 +10,7 @@
 - [Supported Games](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-Games)
 - [Supported Input Devices](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-Input-Devices)
 - [Create a Package](https://github.com/Venomalia/UniversalDynamicInput/wiki/Create-a-Package)
+- [Pack Format](https://github.com/Venomalia/UniversalDynamicInput/wiki/Pack-Format)
 
 ## Goal
 We try to support as many games and input devices as possible. Creating a single package is relatively quick, but supporting all of Dolphin's games takes a lot of time and work. It is not achievable for a single person, so anyone who wants to can [contribute](https://github.com/Venomalia/UniversalDynamicInput/wiki/Create-a-Package) to this project.
