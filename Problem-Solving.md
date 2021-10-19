@@ -28,7 +28,7 @@
 ### I do not see any changes.
 - Is the game [supported](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-Games)?
 - Is your device [supported](../wiki/Supported-Input-Devices)?
-- Are you using Dolphin **5.0-15214** or [newer](https://de.dolphin-emu.org/download/)?
+- Are you using Dolphin **5.0-15214** or [newer](https://dolphin-emu.org/download/)?
 - Are custom textures active? Open Dolphin, enter `Graphics` > `Advanced` tab > Check **`Load Custom Textures`**.
 - Is everything installed [correctly](https://github.com/Venomalia/UniversalDynamicInput/wiki/Installation)?
 
