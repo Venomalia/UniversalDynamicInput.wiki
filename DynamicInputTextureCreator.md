@@ -13,7 +13,7 @@ now everything should be ready to start.
 1. [Add Textures](#add-textures)
 1. [Add Emulated Controls](#add-emulated-controls)
 1. [Defining Regions](#defining-regions)
-1. [Adjust the Metadata](#adjust-the-metadata])
+1. [Adjust the Metadata](#adjust-the-metadata)
 1. [Export to Dolphin](#export-to-dolphin)
 
 ## Choose the Style
@@ -82,12 +82,12 @@ the metadata should look like this.
 - **Output json name**
    > should be identical to the used template `UniversalDIT_<Style>`
 - **Generated folder name**
-   > starts with "#Generated_" followed by packete [name](../Pack-Format#package-name-folder).
+   > starts with "#Generated_" followed by the [`<PACK NAME>`](../Pack-Format#package-name-folder).
 - **Game ID**
    > Right click the game in the game list in dolphin, `properties` > `info` tab > `Game ID:`.
    > the ID is usually 6 digits long, typically we need the first 3 digits to recognize the packet correctly.
 
-## Export content
+## Export to Dolphin
 the package is now almost ready and only needs to be exported.
 1. Navigate to `File` > `Export as Dolphin pack...`.
-1. as save location you should use `Load/DynamicInputTextures/` `<PACK NAME>`.
+1. as save location you should use `Load/DynamicInputTextures/` [`<PACK NAME>`](../Pack-Format#package-name-folder).
