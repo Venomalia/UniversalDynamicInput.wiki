@@ -18,4 +18,4 @@ We try to support as many games and input devices as possible. Creating a single
 ## Contact
 - Visit the [Discord](https://discord.gg/vEQYMPxgSR) to see what the community is working on or to provide feedback.
 - Use [this thread](https://forums.dolphin-emu.org/Thread-universal-dynamic-input-texture-pack) in the Dolphin forum.
-- Open an [issue on GitHub](https://github.com/Venomalia/UniversalDynamicInput/issues/new/choose).
+- [Ask a Question](https://github.com/Venomalia/UniversalDynamicInput/issues/new/choose) on GitHub.
