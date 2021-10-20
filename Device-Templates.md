@@ -3,7 +3,8 @@ These templates are intended to be used with the  [Device Request](https://githu
 # Templates - [Example](#example)
 - [DInput](#dinput)
 - [evdev](#evdev)
-> these templates probably have buttons that your device does not support, these can simply be skipped.
+> - these templates refer to the _beginning_ of the devices ID, like [`evdev`](#evdev)`/0/Microsoft X-Box One S pad`.
+> - your device probably does not use all of these buttons, they can simply be skipped and missing ones can be added.
 
 
 ## `DInput`
