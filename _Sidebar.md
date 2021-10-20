@@ -1,4 +1,4 @@
-### [Wiki](https://github.com/Venomalia/UniversalDynamicInput/wiki)
+### [Wiki](../wiki)
 
 - [Installation](../wiki/Installation)
 - [Problem Solving](../wiki/Problem-solving)
