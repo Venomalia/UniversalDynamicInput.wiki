@@ -1,7 +1,7 @@
 
 - **Quartz/0/Keyboard & Mouse**
   > **Keyboard and Mouse**.
-- **SDL/0/Xbox Wireless Controller** **_`currently not supportable`_**
+- **SDL/0/Xbox Wireless Controller**
   > **X-Box One S** via bluetooth.
 - **SDL/0/PS4 Controller**
   > **DualShock4** wired.
