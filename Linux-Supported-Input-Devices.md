@@ -2,7 +2,9 @@
 - **XInput2/0/Virtual core pointer**
   > **Keyboard and Mouse**.
 - **evdev/0/Microsoft X-Box 360 pad**
+  > **X-Box 360 pad**.
 - **evdev/0/Microsoft X-Box One S pad**
+  > **X-Box One S**.
 - **evdev/0/Sony Interactive Entertainment Wireless Controller**
   > **DualShock4** wired.
 - **evdev/0/Wireless Controller**
@@ -12,9 +14,11 @@
 - **DSUClient/1/BetterJoy**
   > **Switch Joy-con**.
 - **DSUClient/0/DualShock4**
-  > **DualShock4**.
+  > **DualShock4**, recommended [ds4drv](https://github.com/chrippa/ds4drv).
+
+### Device Request
+if your device is not listed you can make a [device request](https://github.com/Venomalia/UniversalDynamicInput/issues/new/choose).
 
 ### DSUClient
-If you use **ds4drv** or any other **DSUClient** you have to name them correctly.
-
-Enter `Controller Settings` > `Alternate Input Sources`. Use the name "DualShock4" or "BetterJoy" for Switch controllers.
+If you use **ds4drv** or any other **DSUClient** you have to name them correctly.  
+Enter `Controller Settings` > **`Alternate Input Sources`**. Use the name `DualShock4` or `BetterJoy` for Switch controllers.
