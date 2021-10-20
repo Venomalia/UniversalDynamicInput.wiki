@@ -39,9 +39,9 @@ It is also possible to clone this repository to `~/.dolphin-emu/Load/DynamicInpu
 `~/.local/share/dolphin-emu/Load/DynamicInputTextures` depending on your system
 
 ## macOS:
-Not supported.
-
+### **Not supported.**
 Please [get in touch](../wiki#contact) if you would like to help support macOS.
 
 ## Android:
-Not supported.
+### **Not supported.**
+Currently there are no plans to change that.
