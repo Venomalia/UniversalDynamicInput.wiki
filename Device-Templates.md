@@ -3,6 +3,7 @@ These templates are intended to be used with the  [Device Request](https://githu
 # Templates - [Example](#example)
 - [DInput](#dinput)
 - [evdev](#evdev)
+- [SDL](#sdl)
 > these templates refer to the _beginning_ of the devices ID, like [`evdev`](#evdev)`/0/Microsoft X-Box One S pad`.  
 > your device probably does not use all of these buttons, they can simply be skipped and missing ones can be added.
 
@@ -24,16 +25,16 @@ These templates are intended to be used with the  [Device Request](https://githu
 "`Button 13`" =
 "`Button 14`" =
 "`Button 15`" =
+"`Hat 0 N`" =
+"`Hat 0 E`" =
+"`Hat 0 S`" =
+"`Hat 0 W`" =
 "`Axis Z+`" =
 "`Axis Z-`" =
 "`Axis X-`" =
 "`Axis X+`" =
 "`Axis Y+`" =
 "`Axis Y-`" =
-"`Hat 0 E`" =
-"`Hat 0 N`" =
-"`Hat 0 S`" =
-"`Hat 0 W`" =
 "`Axis Xr-`" =
 "`Axis Xr+`" =
 "`Axis Yr+`" =
@@ -54,24 +55,56 @@ These templates are intended to be used with the  [Device Request](https://githu
 "TR" =
 "`TL2`" =
 "`TR2`" =
-"`Axis 7-`" =
-"`Axis 7+`" =
-"`Axis 6+`" =
-"`Axis 6-`" =
-"`Axis 1+`" =
-"`Axis 1-`" =
 "`Axis 0+`" =
 "`Axis 0-`" =
+"`Axis 1+`" =
+"`Axis 1-`" =
 "THUMBL" =
-"`Axis 4+`" =
-"`Axis 4-`" =
 "`Axis 3+`" =
 "`Axis 3-` =
+"`Axis 4+`" =
+"`Axis 4-`" =
 "THUMBR" =
+"`Axis 6+`" =
+"`Axis 6-`" =
+"`Axis 7-`" =
+"`Axis 7+`" =
 "`Full Axis 2+`" =
 "`Full Axis 5+`" =
 ```
 
+## `SDL`
+```
+"`Button 1`" =
+"`Button 2`" =
+"`Button 3`" =
+"`Button 4`" =
+"`Button 5`" =
+"`Button 6`" =
+"`Button 7`" =
+"`Button 8`" =
+"`Button 9`" =
+"`Button 10`" =
+"`Button 11`" =
+"`Button 12`" =
+"`Button 13`" =
+"`Button 14`" =
+"`Button 15`" =
+"`Hat 0 N`" =
+"`Hat 0 E`" =
+"`Hat 0 S`" =
+"`Hat 0 W`" =
+"`Axis 0+`" =
+"`Axis 0-`" =
+"`Axis 1+`" =
+"`Axis 1-`" =
+"`Axis 2+`" =
+"`Axis 2-`" =
+"`Axis 3+`" =
+"`Axis 3-`" =
+"`Full Axis 4+`" =
+"`Full Axis 5+`" =
+```
 
 # Example
 ### [`evdev`](#evdev)`/0/Microsoft X-Box One S pad`
