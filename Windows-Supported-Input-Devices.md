@@ -2,15 +2,15 @@
 - **DInput/0/Keyboard Mouse**
   > **Keyboard and Mouse**.
 - **XInput/0/Gamepad**
-  > **XInput** like Xbox 360, Xbox One or Xbox Series X. Changeable to [DualShock](#devicestexturechanger).
+  > any **XInput** device, such as Xbox 360, Xbox One or Xbox Series X.
 - **Bluetooth/0/Wii Remote**
   > Connect a Real **Wii Remote** with [Emulated Controllers](https://wiki.dolphin-emu.org/index.php?title=Configuring_Controllers#Real_Wii_Remote).
 - **DSUClient/0/BetterJoy**
-  > **Switch Pro controller**, requires [BetterJoy](https://github.com/Davidobot/BetterJoy).
+  > **Switch Pro controller**, recommended [BetterJoy](https://github.com/Davidobot/BetterJoy).
 - **DSUClient/1/BetterJoy**
-  > **Switch Joy-con**, requires [BetterJoy](https://github.com/Davidobot/BetterJoy).
+  > **Switch Joy-con**, recommended [BetterJoy](https://github.com/Davidobot/BetterJoy).
 - **DSUClient/0/DualShock4**
-  > **DualShock4**, requires [DS4windows](https://github.com/Ryochan7/DS4Windows).
+  > **DualShock4**, recommended [DS4windows](https://github.com/Ryochan7/DS4Windows).
 - **DInput/0/Bluetooth LE...**
   > **Xbox Series X** via bluetooth.
 - **DInput/0/Wireless Gamepad**
@@ -20,10 +20,12 @@
 - **DInput/0/USB GamePad**
   > **General DInput**.
 
-### DSUClient
-If you use **BetterJoy**, **DS4Windows** or any other **DSUClient** you have to name them correctly.
+### Device Request
+if your device is not listed you can make a [device request](https://github.com/Venomalia/UniversalDynamicInput/issues/new/choose).
 
-Enter `Controller Settings` > `Alternate Input Sources`. Use the name "DualShock4" or "BetterJoy" for Switch controllers.
+### DSUClient
+If you use **BetterJoy**, **DS4Windows** or any other **DSUClient** you have to name them correctly.  
+Enter `Controller Settings` > **`Alternate Input Sources`**. Use the name `DualShock4` or `BetterJoy` for Switch controllers.
 
 ## DevicesTextureChanger
 With the **DevicesTextureChanger.bat** in **#DefaultDevices** you can exchange certain devices.
