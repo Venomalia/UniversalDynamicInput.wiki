@@ -1,9 +1,11 @@
-## Which operating system do you use?
+## Supported Input Devices for?
 
-### [Windows](../wiki/Windows-Supported-Input-Devices)
+### - [Windows](../wiki/Windows-Supported-Input-Devices)
 
-### [Linux](../wiki/Linux-Supported-Input-Devices)
+### - [Linux](../wiki/Linux-Supported-Input-Devices)
 
-### [MacOS](../wiki/Installation#macos)
+### - [MacOS](../wiki/Installation#macos)
 
-### [Android](../wiki/Installation#android) 
+### - [Android](../wiki/Installation#android)
+
+---
