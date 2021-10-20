@@ -15,8 +15,7 @@
   - Portable mode (portable.txt), `DolphinDirectory\User\Load`
 - Open Dolphin, enter `Graphics` > `Advanced` tab > Check `Load Custom Textures`.
 
-As soon as you start a [supported game](../wiki/Supported-Games), Dolphin should generate and load the textures.
-
+As soon as you start a [supported game](../wiki/Supported-Games), Dolphin should generate and load the textures.  
 If you have any problems take a look at our [troubleshooting](../wiki/Problem-solving#troubleshooting) guide.
 
 ### Clone 
@@ -36,7 +35,8 @@ It is also possible to clone this repository to `Load/DynamicInputTextures`
 If you have any problems take a look at our [troubleshooting](../wiki/Problem-solving#troubleshooting) guide.
 
 ### Clone 
-It is also possible to clone this repository to `~/.dolphin-emu/Load/DynamicInputTextures` or `~/.local/share/dolphin-emu/Load/DynamicInputTextures` depending on your system
+It is also possible to clone this repository to `~/.dolphin-emu/Load/DynamicInputTextures` or  
+`~/.local/share/dolphin-emu/Load/DynamicInputTextures` depending on your system
 
 ## macOS:
 Not supported.
