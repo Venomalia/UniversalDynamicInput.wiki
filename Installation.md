@@ -19,7 +19,7 @@ As soon as you start a [supported game](../wiki/Supported-Games), Dolphin should
 If you have any problems take a look at our [troubleshooting](../wiki/Problem-solving#troubleshooting) guide.
 
 ### Clone 
-It is also possible to clone this repository to `Load/DynamicInputTextures`
+It is also possible to [clone](../) this repository to `Load/DynamicInputTextures`
 
 ## Linux:
 ### Requires
@@ -35,14 +35,14 @@ It is also possible to clone this repository to `Load/DynamicInputTextures`
 If you have any problems take a look at our [troubleshooting](../wiki/Problem-solving#troubleshooting) guide.
 
 ### Clone 
-It is also possible to clone this repository to `~/.dolphin-emu/Load/DynamicInputTextures` or  
+It is also possible to [clone](../) this repository to `~/.dolphin-emu/Load/DynamicInputTextures` or  
 `~/.local/share/dolphin-emu/Load/DynamicInputTextures` depending on your system
 
 ## macOS:
 ### Requires
 - Dolphin 5.0-15214 or [newer](https://dolphin-emu.org/download/).
 - The last [release](https://github.com/Venomalia/UniversalDynamicInput/releases) of UniversalDynamicInput.
-- At least one [Supported Device](../wiki/Linux-Supported-Input-Devices).
+- At least one [Supported Device](../wiki/MacOS-Supported-Input-Devices).
 
 ### Installation
 - Place the **DynamicInputTextures** folder into Dolphin's **Load** directory,
@@ -52,7 +52,7 @@ It is also possible to clone this repository to `~/.dolphin-emu/Load/DynamicInpu
 If you have any problems take a look at our [troubleshooting](../wiki/Problem-solving#troubleshooting) guide.
 
 ### Clone 
-It is also possible to clone this repository to `~/Library/Application Support/Dolphin/Load`
+It is also possible to [clone](../) this repository to `~/Library/Application Support/Dolphin/Load`
 
 
 ## Android:
