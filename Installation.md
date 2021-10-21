@@ -39,8 +39,21 @@ It is also possible to clone this repository to `~/.dolphin-emu/Load/DynamicInpu
 `~/.local/share/dolphin-emu/Load/DynamicInputTextures` depending on your system
 
 ## macOS:
-### **Not supported.**
-Please [get in touch](../wiki#contact) if you would like to help support macOS.
+### Requires
+- Dolphin 5.0-15214 or [newer](https://dolphin-emu.org/download/).
+- The last [release](https://github.com/Venomalia/UniversalDynamicInput/releases) of UniversalDynamicInput.
+- At least one [Supported Device](../wiki/Linux-Supported-Input-Devices).
+
+### Installation
+- Place the **DynamicInputTextures** folder into Dolphin's **Load** directory,
+  - Standard directory,`~/Library/Application Support/Dolphin/Load`
+- Open Dolphin, enter `Graphics` > `Advanced` tab > Check `Load Custom Textures`.
+
+If you have any problems take a look at our [troubleshooting](../wiki/Problem-solving#troubleshooting) guide.
+
+### Clone 
+It is also possible to clone this repository to `~/Library/Application Support/Dolphin/Load`
+
 
 ## Android:
 ### **Not supported.**
