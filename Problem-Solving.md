@@ -31,5 +31,7 @@
 - Are you using Dolphin **5.0-15214** or [newer](https://dolphin-emu.org/download/)?
 - Are custom textures active? Open Dolphin, enter `Graphics` > `Advanced` tab > Check **`Load Custom Textures`**.
 - Is everything installed [correctly](https://github.com/Venomalia/UniversalDynamicInput/wiki/Installation)?
+   - then Dolphin will generate the textures under `\Load\Textures\#Generated_<Game Name>`.  
+     if the folder exists, please read the section [**I See `?` Buttons**](#i-see--buttons).
 
 ### [Contact us](../wiki#contact) if you can't find the problem.
