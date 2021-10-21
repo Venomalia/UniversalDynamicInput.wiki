@@ -3,8 +3,11 @@
 # *Welcome to the [UniversalDynamicInput](https://github.com/Venomalia/UniversalDynamicInput#universal-dynamic-input) wiki!*
 
 **UniversalDynamicInput** is a custom button package for [Dolphin emulator](https://dolphin-emu.org/).  
-It uses [dynamic input textures](https://forums.dolphin-emu.org/Thread-introducing-dynamic-input-textures-a-new-feature-for-controller-icons) to create custom buttons in real time. Unlike traditional button packages, you can change the control settings at any time and the in-game textures will change to match the controller you are currently using.  
-There are also no problems with texture packs. Take a look at this [Dolphin progress report](https://dolphin-emu.org/blog/2020/12/10/dolphin-progress-report-october-2020/#50-12801-dynamic-input-textures-by-iwubcode) for more info.
+It uses [dynamic input textures](https://forums.dolphin-emu.org/Thread-introducing-dynamic-input-textures-a-new-feature-for-controller-icons) to create custom buttons in **real time**.  
+Unlike traditional button packs, you can change the control settings at **any time**,  
+the in-game buttons are automatically updated to match the controller and setting you're use.  
+Another advantage is that there are no problems with other texture packs.  
+Take a look at this [Dolphin progress report](https://dolphin-emu.org/blog/2020/12/10/dolphin-progress-report-october-2020/#50-12801-dynamic-input-textures-by-iwubcode) for more info.
 
 ### Wiki content
 - [Installation](../wiki/Installation)
