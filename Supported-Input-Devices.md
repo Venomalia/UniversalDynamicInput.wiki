@@ -4,7 +4,7 @@
 
 ### - [Linux](../wiki/Linux-Supported-Input-Devices)
 
-### - [MacOS](../wiki/Installation#macos)
+### - [MacOS](../wiki/MacOS-Supported-Input-Devices)
 
 ### - [Android](../wiki/Installation#android)
 
