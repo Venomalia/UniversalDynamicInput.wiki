@@ -23,7 +23,7 @@
 - The controller is not **port_1** for GC or **Wiimote_1** for Wii? Check Controller settings.
 - If you use BetterJoy, DS4Windows or any other **DSUClient** you have to name them [correctly](../wiki/Windows-Supported-Input-Devices#dsuclient).
 - Your device is not [supported](../wiki/Supported-Input-Devices)?
-- You have several controllers? Currently only the first one is supported! Use **"XInput_0_Gamepad"** not **"XInput_1_Gamepad"**
+- You have several controllers? Currently only the first one is supported! Use **"XInput/0/Gamepad"** not **"XInput/1/Gamepad"**
 
 ### I do not see any changes.
 - Is the game [supported](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-Games)?
