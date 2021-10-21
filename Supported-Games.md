@@ -30,6 +30,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Mario Superstar Baseball
 - Metroid Prime 1
 - Metroid Prime 2
+- Need for Speed Carbon
 - Need for Speed Most Wanted
 - Need for Speed Underground 2
 - One Piece Grand Adventure
@@ -76,6 +77,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - DK Country Returns
 - Donkey Kong Jet Race
 - Dragon Ball Revenge of King Piccolo
+- Dragon Ball Z Budokai Tenkaichi 3
 - Excite Truck
 - FFCC Crystal Bearers
 - FIFA 15 Legacy Edition
