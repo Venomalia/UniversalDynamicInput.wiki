@@ -10,6 +10,7 @@
 - At least one Supported [Input Device](../wiki/Supported-Input-Devices) and [Game](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-games).
 
 ## Windows:
+**You must remove older versions to install a new one!**
 1. Place the **DynamicInputTextures** folder into Dolphin's **Load** directory:
    - Standard directory, _`%UserName%\Documents\Dolphin Emulator\Load`_
    - Portable mode (portable.txt), Dolphin's **Installation directory** + _`\User\Load`_
@@ -22,6 +23,7 @@
 It is also possible to [clone](../) this repository to `Load/DynamicInputTextures`
 
 ## Linux:
+**You must remove older versions to install a new one!**
 1. Place the **DynamicInputTextures** folder into Dolphin's **Load** directory,
    - This may be located at `~/.dolphin-emu/Load` or `~/.local/share/dolphin-emu/Load` depending on your system
 1. Open Dolphin, enter `Graphics` > `Advanced` tab > Check `Load Custom Textures`.
@@ -34,6 +36,7 @@ It is also possible to [clone](../) this repository to `~/.dolphin-emu/Load/Dyna
 `~/.local/share/dolphin-emu/Load/DynamicInputTextures` depending on your system
 
 ## macOS:
+**You must remove older versions to install a new one!**
 1. Place the **DynamicInputTextures** folder into Dolphin's **Load** directory,
    - Standard directory,`~/Library/Application Support/Dolphin/Load`
 1. Open Dolphin, enter `Graphics` > `Advanced` tab > Check `Load Custom Textures`.
