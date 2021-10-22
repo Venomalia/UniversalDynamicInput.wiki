@@ -1,10 +1,8 @@
->
 ### Contents
 - [Windows](#Windows)
 - [Linux](#Linux)
 - [macOS](#macOS)
 - [Android](#Android)
->
 
 ## Requires
 - Dolphin 5.0-15214 or [newer](https://dolphin-emu.org/download/).
