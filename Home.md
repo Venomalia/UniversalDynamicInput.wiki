@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/wuP64xG.png" alt="drawing" width="650"/>
+<img src="https://github.com/Venomalia/UniversalDynamicInput/blob/main/.github/Images/Logo_media.png" alt="UniversalDynamicInput Logo" width="650"/>
 
 # *Welcome to the [UniversalDynamicInput](https://github.com/Venomalia/UniversalDynamicInput#universal-dynamic-input) wiki!*
 
