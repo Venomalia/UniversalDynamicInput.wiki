@@ -17,6 +17,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Eternal Darkness
 - Fire Emblem Path of Radiance
 - F-ZERO GX
+- GameCube BIOS Menu
 - Harvest Moon A Wonderful Life (EN,DE)
 - Kirby Air Ride
 - Luigis Mansion
@@ -38,6 +39,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Phantasy Star Online 1&2
 - Pikmin 1
 - Pikmin 2
+- Pokemon Box: Ruby and Sapphire
 - Pokemon Colosseum
 - Pokemon XD
 - Prince of Persia The Sands of Time
@@ -113,6 +115,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Super Mario Galaxy 2
 - Super Paper Mario
 - Super Smash Bros Brawl
+- The Bigs 2
 - The Last Story
 - The Simpsons
 - Tony Hawk's Proving Ground
