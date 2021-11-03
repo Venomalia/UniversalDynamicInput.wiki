@@ -97,7 +97,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Muramasa The Demon Blade
 - Need for Speed Carbon
 - Need for Speed Undercover
-- New Mario Wii
+- New Super Mario Bros. Wii
 - Pandora's Tower
 - Pikmin 1
 - Pikmin 2
@@ -124,6 +124,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Wii Sports Resort
 - Zelda Skyward Sword
 - Zelda Twilight Princess
+- [HACK] Newer Super Mario Bros. Wii
 
 ## Wii Channels
 - Mii Channel 
@@ -138,6 +139,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Mario Party 2
 - Paper Mario
 - Pokémon Snap
+- Sin and Punishment
 - Super Smash Bros
 - Super Mario 64
 - Zelda Majora's Mask
