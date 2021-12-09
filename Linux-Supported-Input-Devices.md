@@ -14,7 +14,7 @@
 - **DSUClient/1/BetterJoy**
   > **Switch Joy-con**.
 - **DSUClient/0/DualShock4**
-  > **DualShock4**, recommended [ds4drv](https://github.com/chrippa/ds4drv).
+  > **DualShock4**, recommended [ds4drv](https://github.com/TheDrHax/ds4drv-cemuhook).
 
 ### Device Request
 if your device is not listed you can make a [device request](https://github.com/Venomalia/UniversalDynamicInput/issues/new/choose).
