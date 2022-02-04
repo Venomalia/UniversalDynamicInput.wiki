@@ -4,7 +4,7 @@
 - **evdev/0/Microsoft X-Box 360 pad**
   > **X-Box 360 pad**.
 - **evdev/0/Microsoft X-Box One S pad**
-  > **X-Box One S**.
+  > **X-Box One S wired**.
 - **evdev/0/Sony Interactive Entertainment Wireless Controller**
   > **DualShock4** wired.
 - **evdev/0/Wireless Controller**
