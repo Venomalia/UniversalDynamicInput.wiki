@@ -8,7 +8,7 @@
 - **evdev/0/Xbox Wireless Controller** (v1.7+)
   > **X-Box One S** wireless via bluetooth.
 - **evdev/0/Sony Interactive Entertainment Wireless Controller**
-  > **DualShock4** wired.
+  > **DualShock 3,4,5 (DualSense)** wired.
 - **evdev/0/Wireless Controller**
   > **DualShock4** via bluetooth.
 - **DSUClient/0/BetterJoy**
@@ -16,7 +16,7 @@
 - **DSUClient/1/BetterJoy**
   > **Switch Joy-con**.
 - **DSUClient/0/DualShock4**
-  > **DualShock4**, recommended [ds4drv](https://github.com/TheDrHax/ds4drv-cemuhook).
+  > **DualShock 3,4,5 (DualSense)**, recommended [ds4drv](https://github.com/TheDrHax/ds4drv-cemuhook).
 
 ### Device Request
 if your device is not listed you can make a [device request](https://github.com/Venomalia/UniversalDynamicInput/issues/new/choose).
