@@ -25,7 +25,7 @@ if your device is not listed you can make a [device request](https://github.com/
 
 ### DSUClient
 If you use **BetterJoy**, **DS4Windows** or any other **DSUClient** you have to name them correctly.  
-Enter `Controller Settings` > **`Alternate Input Sources`**. Use the name `DualShock 3,4,5 (DualSense)` or `BetterJoy` for Switch controllers.
+Enter `Controller Settings` > **`Alternate Input Sources`**. Use the name `DualShock4` or `BetterJoy` for Switch controllers.
 
 ## DevicesTextureChanger
 With the **DevicesTextureChanger.bat** in **#DefaultDevices** you can exchange certain devices.
