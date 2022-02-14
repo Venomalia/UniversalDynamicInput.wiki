@@ -10,13 +10,13 @@
 - **DSUClient/1/BetterJoy**
   > **Switch Joy-con**, recommended [BetterJoy](https://github.com/Davidobot/BetterJoy).
 - **DSUClient/0/DualShock4**
-  > **DualShock4**, recommended [DS4windows](https://github.com/Ryochan7/DS4Windows).
+  > **DualShock 3,4,5 (DualSense)**, recommended [DS4windows](https://github.com/Ryochan7/DS4Windows).
 - **DInput/0/Bluetooth LE...**
   > **Xbox Series X** via bluetooth.
 - **DInput/0/Wireless Gamepad**
   > **Switch Pro controller** via bluetooth.
 - **DInput/0/Wireless Controller**
-  > **DualShock4** via bluetooth.
+  > **DualShock 3,4,5 (DualSense)** via bluetooth.
 - **DInput/0/USB GamePad**
   > **General DInput**.
 
@@ -25,7 +25,7 @@ if your device is not listed you can make a [device request](https://github.com/
 
 ### DSUClient
 If you use **BetterJoy**, **DS4Windows** or any other **DSUClient** you have to name them correctly.  
-Enter `Controller Settings` > **`Alternate Input Sources`**. Use the name `DualShock4` or `BetterJoy` for Switch controllers.
+Enter `Controller Settings` > **`Alternate Input Sources`**. Use the name `DualShock 3,4,5 (DualSense)` or `BetterJoy` for Switch controllers.
 
 ## DevicesTextureChanger
 With the **DevicesTextureChanger.bat** in **#DefaultDevices** you can exchange certain devices.
