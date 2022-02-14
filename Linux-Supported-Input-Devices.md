@@ -10,7 +10,7 @@
 - **evdev/0/Sony Interactive Entertainment Wireless Controller**
   > **DualShock 3,4,5 (DualSense)** wired.
 - **evdev/0/Wireless Controller**
-  > **DualShock4** via bluetooth.
+  > **DualShock 3,4,5 (DualSense)** via bluetooth.
 - **DSUClient/0/BetterJoy**
   > **Switch Pro controller**.
 - **DSUClient/1/BetterJoy**
