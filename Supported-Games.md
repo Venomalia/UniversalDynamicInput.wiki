@@ -6,25 +6,26 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - [Wii Channels](#wii-channels)
 - [WiiWare](#wiiware)
 - [Virtual Console](#virtual-console)
+- [Notes](#notes)
 
 ## GameCube
 - Baten Kaitos Eternal Wings
 - Beyond Good & Evil
-- Chibi-Robo
+- Chibi-Robo[⁵](#notes)
 - Dancing Stage Mario Mix
 - Doshin the Giant
 - Dragon Ball Z Sagas
 - Eternal Darkness
 - Fire Emblem Path of Radiance
-- F-ZERO GX
+- F-ZERO GX[¹](#notes)
 - GameCube BIOS Menu
 - Harvest Moon A Wonderful Life (EN,DE)
-- Kirby Air Ride
+- Kirby Air Ride[⁵](#notes)
 - Luigis Mansion
 - Mario Golf Toadstool Tour
 - Mario Kart Double Dash
 - Mario Party 4
-- Mario Party 5
+- Mario Party 5[²](#notes)
 - Mario Party 6
 - Mario Party 7
 - Mario Power Tennis
@@ -38,7 +39,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Paper Mario The Thousand-Year Door
 - Phantasy Star Online 1&2
 - Pikmin 1
-- Pikmin 2
+- Pikmin 2[⁴](#notes)
 - Pokemon Box: Ruby and Sapphire
 - Pokemon Colosseum
 - Pokemon XD
@@ -53,7 +54,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Sonic Mega Collection
 - Sonic Riders
 - Soulcalibur II
-- Star Fox Adventures
+- Star Fox Adventures[⁴](#notes)
 - Star Fox Assault
 - Super Mario Strikers
 - Super Mario Sunshine
@@ -81,13 +82,14 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Dragon Ball Revenge of King Piccolo
 - Dragon Ball Z Budokai Tenkaichi 3
 - Excite Truck
-- FFCC Crystal Bearers
-- FIFA 15 Legacy Edition
+- FFCC Crystal Bearers[⁴](#notes)
+- FIFA 15 Legacy Edition[⁴](#notes)
 - Fire Emblem Radiant Dawn
 - Fortune Street
 - Fragile Dreams
 - Kirby's Return to Dreamland
-- Mario Kart Wii
+- Looney Tunes Acme Arsenal[² ³](#notes)
+- Mario Kart Wii[¹](#notes)
 - Mario Party 8
 - Mario Party 9
 - Mario Strikers Charged
@@ -100,7 +102,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - New Super Mario Bros. Wii
 - Pandora's Tower
 - Pikmin 1
-- Pikmin 2
+- Pikmin 2[⁴](#notes)
 - Punch Out
 - Rayman Raving Rabbids
 - Rayman Raving Rabbids 2
@@ -111,8 +113,8 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Spider-Man Shattered Dimensions
 - Sonic and the Black Knight
 - Sonic Colours
-- Super Mario Galaxy 1
-- Super Mario Galaxy 2
+- Super Mario Galaxy 1[¹](#notes)
+- Super Mario Galaxy 2[¹](#notes)
 - Super Paper Mario
 - Super Smash Bros Brawl
 - The Bigs 2
@@ -148,3 +150,11 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - [HACK] Zelda Dawn & Dusk
 - [HACK] Zelda Nimpize Adventure
 - [HACK] Zelda The Missing Link
+
+# Notes
+
+1. Controls are based on text instead of a seperate texture.
+2. Buttons use a separate model instead of the alpha channel or a texture mask.
+3. In game textures aspect ratio does not match textures.
+4. Textures use a filter effect.
+5. [Game-specific](https://github.com/Venomalia/UniversalDynamicInput/wiki/Problem-solving#game-specific-issues) Issues.
