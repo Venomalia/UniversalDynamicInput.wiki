@@ -7,7 +7,7 @@
 - **Kirby Air Ride**: A button must be symmetrical
 - **Chibi robo**: The start button texture is also used as a pointer in the control menu.
 - Controls based on **text** can not be changed.
-  > Mario Sunshine, Mario Kart Wii, F-Zero GX, Super Mario Galaxy1&2 and many more.
+  > Dragon's Lair 3D, Mario Kart Wii, F-Zero GX, Super Mario Galaxy1&2 and many more.
 - Buttons that are divided into several textures.
   > Star Fox Adventures: HUD and many n64 games
 - Some games use filters that make it difficult to provide optimal exchange graphics
