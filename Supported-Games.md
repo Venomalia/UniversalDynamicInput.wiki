@@ -39,7 +39,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Paper Mario The Thousand-Year Door
 - Phantasy Star Online 1&2
 - Pikmin 1
-- Pikmin 2[⁴](#notes)
+- Pikmin 2[*⁴](#notes)
 - Pokemon Box: Ruby and Sapphire
 - Pokemon Colosseum
 - Pokemon XD
@@ -54,7 +54,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Sonic Mega Collection
 - Sonic Riders
 - Soulcalibur II
-- Star Fox Adventures[⁴](#notes)
+- Star Fox Adventures[⁵](#notes)
 - Star Fox Assault
 - Super Mario Strikers
 - Super Mario Sunshine
@@ -82,8 +82,8 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Dragon Ball Revenge of King Piccolo
 - Dragon Ball Z Budokai Tenkaichi 3
 - Excite Truck
-- FFCC Crystal Bearers[⁴](#notes)
-- FIFA 15 Legacy Edition[⁴](#notes)
+- FFCC Crystal Bearers[*⁴](#notes)
+- FIFA 15 Legacy Edition[*⁴](#notes)
 - Fire Emblem Radiant Dawn
 - Fortune Street
 - Fragile Dreams
@@ -152,7 +152,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - [HACK] Zelda The Missing Link
 
 # Notes
-
+#### *. for all textures otherwise only some.
 1. Controls are based on text instead of a seperate texture.
 2. Buttons use a separate model instead of the alpha channel or a texture mask.
 3. In game textures aspect ratio does not match textures.
