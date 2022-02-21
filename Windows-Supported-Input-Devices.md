@@ -17,6 +17,8 @@
   > **Switch Pro controller** via bluetooth.
 - **DInput/0/Wireless Controller**
   > **DualShock 3,4,5 (DualSense)** via bluetooth.
+- **DInput/0/Core (Plus) Wired Controller**
+  > **Switch Pro controller (PowerA)**
 - **DInput/0/USB GamePad**
   > **General DInput**.
 
