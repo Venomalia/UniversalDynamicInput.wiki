@@ -34,6 +34,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Metroid Prime 2
 - Need for Speed Carbon
 - Need for Speed Most Wanted
+- Need for Speed Underground
 - Need for Speed Underground 2
 - One Piece Grand Adventure
 - Paper Mario The Thousand-Year Door
