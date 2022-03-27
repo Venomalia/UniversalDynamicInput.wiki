@@ -19,6 +19,8 @@
   > **DualShock 3,4,5 (DualSense)** via bluetooth.
 - **DInput/0/Core (Plus) Wired Controller**
   > **Switch Pro controller (PowerA)**
+- **DInput/0/Stadia Controller rev. A** (v1.7+)
+  > **Stadia Controller**.
 - **DInput/0/USB GamePad**
   > **General DInput**.
 
