@@ -11,8 +11,10 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 ## GameCube
 - Baten Kaitos Eternal Wings
 - Beyond Good & Evil
+- Billy Hatcher and the Giant Egg
 - Chibi-Robo[⁵](#notes)
 - Dancing Stage Mario Mix
+- Digimon World 4 
 - Doshin the Giant
 - Dragon Ball Z Sagas
 - Eternal Darkness
@@ -20,7 +22,11 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - F-ZERO GX[¹](#notes)
 - GameCube BIOS Menu
 - Harvest Moon A Wonderful Life (EN,DE)
+- Harvest Moon A Proud Life
+- Harvest Moon Another Proud Life
+- Harvest Moon Another Wonderful Life
 - Kirby Air Ride[⁵](#notes)
+- Looney Tunes Acme Arsenal
 - Luigis Mansion
 - Mario Golf Toadstool Tour
 - Mario Kart Double Dash
@@ -63,6 +69,8 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Super Monkey Ball 2
 - Super Smash Bros Melee
 - Tales of Symphonia
+- Teenage Mutant Ninja Turtles: Smash-Up
+- Tom And Jerry in War Of The Whiskers
 - The Sims
 - Viewtiful Joe
 - WarioWare Inc
@@ -88,6 +96,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Fire Emblem Radiant Dawn
 - Fortune Street
 - Fragile Dreams
+- Kirby's Epic Yarn
 - Kirby's Return to Dreamland
 - Looney Tunes Acme Arsenal[² ³](#notes)
 - Mario Kart Wii[¹](#notes)
@@ -105,12 +114,14 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Pikmin 1
 - Pikmin 2[⁴](#notes)
 - Punch Out
+- Rabbids Go Home
 - Rayman Raving Rabbids
 - Rayman Raving Rabbids 2
 - Rhythm Heaven Fever
 - Rune Factory Frontier
 - Rune Factory Tides of Destiny
 - Sin and Punishment 2
+- Skylanders Spyro's Adventure
 - Spider-Man Shattered Dimensions
 - Sonic and the Black Knight
 - Sonic Colours
