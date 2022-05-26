@@ -5,7 +5,7 @@
 - [Android](#Android)
 
 ## Requires
-- Dolphin 5.0-15214 or [newer](https://dolphin-emu.org/download/).
+- At least Dolphin 5.0-12801 recommended **5.0-15214** or [newer](https://dolphin-emu.org/download/), PrimeHack 1.0.5 also has support.
   > for Linux, you have to [compile Dolphin yourself](https://github.com/dolphin-emu/dolphin/wiki/Building-for-Linux).
 - The last [release](https://github.com/Venomalia/UniversalDynamicInput/releases/latest) of UniversalDynamicInput.
   > You must remove older versions to install a new one!
