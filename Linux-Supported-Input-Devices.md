@@ -5,7 +5,7 @@
   > **X-Box 360 pad**.
 - **evdev/0/Microsoft X-Box One S pad**
   > **X-Box One S** wired.
-- **evdev/0/Xbox Wireless Controller** (v1.7+)
+- **evdev/0/Xbox Wireless Controller**
   > **X-Box One S** wireless via bluetooth.
 - **evdev/0/Sony Interactive Entertainment Wireless Controller**
   > **DualShock 3,4,5 (DualSense)** wired.
