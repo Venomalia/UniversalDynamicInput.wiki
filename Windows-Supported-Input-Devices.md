@@ -13,16 +13,20 @@
   > **DualShock 3,4,5 (DualSense)**, recommended [DS4windows](https://github.com/Ryochan7/DS4Windows).
 - **DInput/0/Bluetooth LE...**
   > **Xbox Series X** via bluetooth.
+- **DInput/0/Pro Controller**
+  > **Switch Pro controller**.
 - **DInput/0/Wireless Gamepad**
   > **Switch Pro controller** via bluetooth.
 - **DInput/0/Wireless Controller**
   > **DualShock 3,4,5 (DualSense)** via bluetooth.
 - **DInput/0/Core (Plus) Wired Controller**
   > **Switch Pro controller (PowerA)**
-- **DInput/0/Stadia Controller rev. A** (v1.7+)
+- **DInput/0/Stadia Controller rev. A**
   > **Stadia Controller**.
 - **DInput/0/USB GamePad**
   > **General DInput**.
+- **DInput/0/Twin USB Joystick**
+  > Twin USB Gamepad PS2 adapter
 
 ### Device Request
 if your device is not listed you can make a [device request](https://github.com/Venomalia/UniversalDynamicInput/issues/new/choose).
