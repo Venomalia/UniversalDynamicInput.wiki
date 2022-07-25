@@ -17,6 +17,8 @@
   > **Switch Joy-con**.
 - **DSUClient/0/DualShock4**
   > **DualShock 3,4,5 (DualSense)**, recommended [ds4drv](https://github.com/TheDrHax/ds4drv-cemuhook).
+- **evdev/0/Bensussen Deutsch & Associates,Inc.(BDA) NSW Spectra Wired Controller**
+  > **Switch PowerA Spectra Wired Controller**.
 
 ### Device Request
 if your device is not listed you can make a [device request](https://github.com/Venomalia/UniversalDynamicInput/issues/new/choose).
