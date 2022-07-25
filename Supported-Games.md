@@ -55,12 +55,14 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Prince of Persia Warrior Within
 - Rayman 3
 - Resident Evil 4
+- Resident Evil Code Veronica
 - Shadow the Hedgehog
 - Shrek SuperSlam
 - Shadow the Hedgehog
 - Sonic Mega Collection
 - Sonic Riders
 - Soulcalibur II
+- SpongeBob SquarePants: Lights, Camera, Pants!
 - Star Fox Adventures[⁵](#notes)
 - Star Fox Assault
 - Super Mario Strikers
@@ -68,9 +70,15 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Super Monkey Ball
 - Super Monkey Ball 2
 - Super Smash Bros Melee
+- Tak: The Great Juju Challenge
 - Tales of Symphonia
+- Teenage Mutant Ninja Turtles
 - Teenage Mutant Ninja Turtles: Smash-Up
 - Tom And Jerry in War Of The Whiskers
+- Tom Clancy's Rainbow Six Lockdown
+- Tom Clancy's Splinter Cell Chaos Theory
+- Tony Hawk's Pro Skater 4
+- Tony Hawk's Underground
 - The Sims
 - Viewtiful Joe
 - WarioWare Inc
@@ -90,7 +98,9 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Donkey Kong Jet Race
 - Dragon Ball Revenge of King Piccolo
 - Dragon Ball Z Budokai Tenkaichi 3
+- Epic Mickey
 - Excite Truck
+- Fatal Frame IV
 - FFCC Crystal Bearers[*⁴](#notes)
 - FIFA 15 Legacy Edition[*⁴](#notes)
 - Fire Emblem Radiant Dawn
