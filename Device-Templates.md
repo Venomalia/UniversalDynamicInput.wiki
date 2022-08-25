@@ -55,6 +55,8 @@ These templates are intended to be used with the  [Device Request](https://githu
 "TR" =
 "`TL2`" =
 "`TR2`" =
+"C" =
+"Z" =
 "`Axis 0+`" =
 "`Axis 0-`" =
 "`Axis 1+`" =
