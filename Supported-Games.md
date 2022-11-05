@@ -21,6 +21,10 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Fire Emblem Path of Radiance
 - F-ZERO GX[¹](#notes)
 - GameCube BIOS Menu
+- Harry Potter and the Chamber of Secrets
+- Harry Potter and the Goblet of Fire
+- Harry Potter and the Prisoner of Azkaban
+- Harry Potter and the Sorcerer's Stone
 - Harvest Moon A Wonderful Life (EN,DE)
 - Harvest Moon A Proud Life
 - Harvest Moon Another Proud Life
