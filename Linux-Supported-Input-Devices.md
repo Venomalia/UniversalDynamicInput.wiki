@@ -3,6 +3,8 @@
   > **Keyboard and Mouse**.
 - **evdev/0/Microsoft X-Box 360 pad**
   > **X-Box 360 pad**.
+- **evdev/0/Microsoft X-Box 360 pad 0**
+  > **Steam Deck**.
 - **evdev/0/Microsoft X-Box One S pad**
   > **X-Box One S** wired.
 - **evdev/0/Xbox Wireless Controller**
@@ -19,6 +21,8 @@
   > **DualShock 3,4,5 (DualSense)**, recommended [ds4drv](https://github.com/TheDrHax/ds4drv-cemuhook).
 - **evdev/0/Bensussen Deutsch & Associates,Inc.(BDA) NSW Spectra Wired Controller**
   > **Switch PowerA Spectra Wired Controller**.
+- **evdev/0/8BitDo Pro 2**
+  > **8BitDo Pro 2**.
 
 ### Device Request
 if your device is not listed you can make a [device request](https://github.com/Venomalia/UniversalDynamicInput/issues/new/choose).
