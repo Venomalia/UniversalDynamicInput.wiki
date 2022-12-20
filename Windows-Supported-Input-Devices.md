@@ -5,6 +5,10 @@
   > any **XInput** device, such as Xbox 360, Xbox One or Xbox Series X.
 - **Bluetooth/0/Wii Remote**
   > Connect a Real **Wii Remote** with [Emulated Controllers](https://wiki.dolphin-emu.org/index.php?title=Configuring_Controllers#Real_Wii_Remote).
+- **SDL/0/Switch Pro Controller**
+  > **Switch Pro controller**, recommended [BetterJoy](https://github.com/Davidobot/BetterJoy).
+- **SDL/0/Nintendo Switch Joy-Con (L/R)**
+  > **Switch Joy-con**, recommended [BetterJoy](https://github.com/Davidobot/BetterJoy).
 - **DSUClient/0/BetterJoy**
   > **Switch Pro controller**, recommended [BetterJoy](https://github.com/Davidobot/BetterJoy).
 - **DSUClient/1/BetterJoy**
@@ -27,6 +31,8 @@
   > **General DInput**.
 - **DInput/0/Twin USB Joystick**
   > Twin USB Gamepad PS2 adapter
+- **SDL/0/Logitech Gamepad F710**
+  > Logitech F710
 
 ### Device Request
 if your device is not listed you can make a [device request](https://github.com/Venomalia/UniversalDynamicInput/issues/new/choose).
