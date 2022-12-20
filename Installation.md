@@ -1,6 +1,6 @@
 ### Contents
 - [Windows](#Windows)
-- [Linux](#Linux)
+- [Linux, Steam Deck](#Linux)
 - [macOS](#macOS)
 - [Android](#Android)
 
