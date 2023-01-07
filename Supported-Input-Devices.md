@@ -65,7 +65,7 @@
 * **General DInput**
   * `DInput/0/USB GamePad`
 
-### Device Request
+## Device Request
 if your device is not listed you can make a [device request](https://github.com/Venomalia/UniversalDynamicInput/issues/new/choose).
 
 ## DSUClient
