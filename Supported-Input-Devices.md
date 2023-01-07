@@ -1,4 +1,11 @@
-# Supported Input Devices
+
+## Wiki content
+- [Supported Input Devices](./#supported-input-devices)
+- [Device Request](./#device-request)
+- [DSUClient](./#DSUClient)
+
+
+## Supported Input Devices
 
 * **Keyboard and Mouse**
   * `DInput/0/Keyboard Mouse` on Windows.
