@@ -28,9 +28,9 @@ The templates are located in [DynamicInputTextures/#Assets](https://github.com/V
 ### Special features
    > this applies to the style with `Pressed` or `EX` at the end.
 - The sticks directions are exchanged with the [neutral](https://github.com/Venomalia/UniversalDynamicInput/blob/main/%23DefaultDevices/Switch_Joy-Con/Defaultstyle_Pressed/Left%20Stick.png) version.
-- The Dpad direction up and right are exchanged with the [neutral](https://github.com/Venomalia/UniversalDynamicInput/blob/main/%23DefaultDevices/Switch_Pro%20Controller/Defaultstyle_Pressed/Pad.png) version.
+- The Dpad direction up and left are exchanged with the [neutral](https://github.com/Venomalia/UniversalDynamicInput/blob/main/%23DefaultDevices/Switch_Pro%20Controller/Defaultstyle_Pressed/Pad.png) version.
 - The Dpad direction down are exchanged with the [up & down](https://github.com/Venomalia/UniversalDynamicInput/blob/main/%23DefaultDevices/Switch_Pro%20Controller/Defaultstyle_Pressed/Pad%20NS.png) variant.
-- The Dpad direction left are exchanged with the [left & right](https://github.com/Venomalia/UniversalDynamicInput/blob/main/%23DefaultDevices/Switch_Pro%20Controller/Defaultstyle_Pressed/Pad%20EW.png) variant
+- The Dpad direction right are exchanged with the [left & right](https://github.com/Venomalia/UniversalDynamicInput/blob/main/%23DefaultDevices/Switch_Pro%20Controller/Defaultstyle_Pressed/Pad%20EW.png) variant
 #### Devices texture
 - All our styles have a `Device` key that can be used to change the device texture.
 
