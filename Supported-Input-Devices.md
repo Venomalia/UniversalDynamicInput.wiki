@@ -1,7 +1,7 @@
 
 ## overview
 - [Supported Input Devices](./#supported-input-devices)
-- [Device Request](./#device-request)
+- [Device Request](https://github.com/Venomalia/UniversalDynamicInput/issues/new?assignees=&labels=Device+Request&template=device_request.yml)
 - [DSUClient](./#DSUClient)
 
 
