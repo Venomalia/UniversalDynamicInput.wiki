@@ -9,15 +9,22 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - [Notes](#notes)
 
 ## GameCube
+- Asterix & Obelix XXL
+- ATV Quad Power Racing 2
+- Avatar The Last Airbender
 - Baten Kaitos Eternal Wings
 - Beyond Good & Evil
 - Billy Hatcher and the Giant Egg
+- Call of Duty Finest Hour
+- Call of Duty 2 Big Red One
 - Chibi-Robo[⁵](#notes)
+- Crash Tag Team Racing
 - Dancing Stage Mario Mix
 - Digimon World 4 
 - Doshin the Giant
 - Dragon Ball Z Sagas
 - Eternal Darkness
+- FIFA 07
 - Fire Emblem Path of Radiance
 - F-ZERO GX[¹](#notes)
 - GameCube BIOS Menu
@@ -83,6 +90,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Tom Clancy's Splinter Cell Chaos Theory
 - Tony Hawk's Pro Skater 4
 - Tony Hawk's Underground
+- Tony Hawk's Underground 2
 - The Sims
 - Viewtiful Joe
 - WarioWare Inc
@@ -93,6 +101,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Zelda Wind Waker
 
 ## Wii
+- Avatar The Last Airbender
 - Animal Crossing Wii
 - Beat the Beat: Rhythm Paradise
 - Boom Street
