@@ -40,12 +40,12 @@
 * **Switch Pro controller**
   * `DInput/0/Pro Controller`
   * `DInput/0/Wireless Gamepad` via bluetooth.
-  * `SDL/0/Switch Pro Controller` requires a [DSUClient](./#dsuclient).
+  * `SDL/0/Switch Pro Controller`
   * `DSUClient/0/BetterJoy` requires a [DSUClient](./#dsuclient).
   * `DInput/0/Core (Plus) Wired Controller PowerA` from PowerA.
 
 * **Switch Joy-con**
-  * `SDL/0/Nintendo Switch Joy-Con (L/R)` requires a [DSUClient](./#dsuclient).
+  * `SDL/0/Nintendo Switch Joy-Con (L/R)`
   * `DSUClient/1/BetterJoy` requires a DSUClient.
 
 * **Steam Deck**
