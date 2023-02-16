@@ -15,10 +15,9 @@
 * **any XInput device**
   * `XInput/0/Gamepad`
 
-* **X-Box One**
+* **X-Box One / X-Box One S**
   * `WGInput/0/Xbox One Game Controller`
-
-* **X-Box One S**
+  * `evdev/0/Microsoft X-Box One pad`
   * `evdev/0/Microsoft X-Box One S pad`
   * `evdev/0/Xbox Wireless Controller` via bluetooth.
 
@@ -45,8 +44,8 @@
   * `DInput/0/Core (Plus) Wired Controller PowerA` from PowerA.
 
 * **Switch Joy-con**
-  * `SDL/0/Nintendo Switch Joy-Con (L/R)`
-  * `DSUClient/1/BetterJoy` requires a DSUClient.
+  * `SDL/0/Nintendo Switch Joy-Con (L/R)` via bluetooth.
+  * `DSUClient/1/BetterJoy` requires a [DSUClient](./#dsuclient).
 
 * **Steam Deck**
   * `evdev/0/Microsoft X-Box 360 pad 0`
@@ -56,6 +55,7 @@
 
 * **Stadia Controller**
   * `DInput/0/Stadia Controller rev. A`
+  * `SDL/0/Google Stadia Controller`
 
 * **Switch PowerA Spectra Wired Controller**
   * `evdev/0/Bensussen Deutsch & Associates,Inc.(BDA) NSW Spectra Wired Controller`
@@ -65,6 +65,9 @@
 
 * **Logitech F710**
   * `SDL/0/Logitech Gamepad F710`
+
+* **Logitech F310**
+  * `SDL/0/Controller (Gamepad F310)`
 
 * **Wii Remote**
   * `Bluetooth/0/Wii Remote` Connect a Real Wii Remote with [Emulated Controllers](https://wiki.dolphin-emu.org/index.php?title=Configuring_Controllers#Real_Wii_Remote).
