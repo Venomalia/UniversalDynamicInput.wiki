@@ -13,8 +13,8 @@
 
 ## Windows:
 1. Place the **DynamicInputTextures** folder into Dolphin's **Load** directory:
-   - Standard directory, _`%UserName%\Documents\Dolphin Emulator\Load`_
-   - Portable mode (portable.txt), Dolphin's **Installation directory** + _`\User\Load`_
+   - You can find the load folder if you navigate in dolphin to `File` > `Open User Folder` and navigate to the `Load` folder.
+   - The path should now look like this `.\Load\DynamicInputTextures`
 1. Open Dolphin, enter `Graphics` > `Advanced` tab > Check **`Load Custom Textures`**.
 1. The Internal Resolution should be 2 or **more**, enter `Graphics` > `Enhancements` tab > increase **`Internal Resolution`** above 1x.
 1. As soon as you start a [supported game](../wiki/Supported-Games), Dolphin will generate and load the new button textures.  
