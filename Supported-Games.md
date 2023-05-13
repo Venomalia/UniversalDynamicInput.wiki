@@ -103,6 +103,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 ## Wii
 - Avatar The Last Airbender
 - Animal Crossing Wii
+- Arc Rise Fantasia
 - Beat the Beat: Rhythm Paradise
 - Boom Street
 - Castlevania Judgment
@@ -122,6 +123,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Kirby's Epic Yarn
 - Kirby's Return to Dreamland
 - Looney Tunes Acme Arsenal[² ³](#notes)
+- MX vs. ATV Untamed
 - Mario Kart Wii[¹](#notes)
 - Mario Party 8
 - Mario Party 9
@@ -138,6 +140,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Pikmin 2[⁴](#notes)
 - Punch Out
 - Rabbids Go Home
+- Rayman Origins
 - Rayman Raving Rabbids
 - Rayman Raving Rabbids 2
 - Rhythm Heaven Fever
