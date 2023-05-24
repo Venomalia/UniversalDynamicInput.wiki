@@ -35,5 +35,7 @@
 - Is everything installed [correctly](https://github.com/Venomalia/UniversalDynamicInput/wiki/Installation)?
    - then Dolphin will generate the textures under `\Load\Textures\#Generated_<Game Name>`.  
      if the folder exists, please read the section [**I See `?` Buttons**](#i-see--buttons).
+- Are you using controller profiles?
+   - Remove any controller profiles from the game specific User Config, set the desired controller profile as the default for Dolphin, then start the game. This should then create the required game-specific custom-textures. Once working, you can revert the User Config change as well as the default controller profile. 
 
 ### [Contact us](../wiki#contact) if you can't find the problem.
