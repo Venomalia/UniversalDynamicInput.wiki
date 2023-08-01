@@ -17,11 +17,13 @@
 
 * **X-Box One / X-Box One S**
   * `WGInput/0/Xbox One Game Controller`
+  * `SDL/0/Xbox One S Controller`
   * `evdev/0/Microsoft X-Box One pad`
   * `evdev/0/Microsoft X-Box One S pad`
   * `evdev/0/Xbox Wireless Controller` via bluetooth.
 
 * **Xbox Series X**
+  * `SDL/0/Xbox Series X Controller`
   * `DInput/0/Bluetooth LE...`
 
 * **DualShock 3,4,5 (DualSense)**
@@ -35,6 +37,7 @@
 
 * **DualShock 5 (DualSense)**
   * `SDL/0/PS5 Controller`
+  * `SDL/0/DualSense Wireless Controller`
 
 * **Switch Pro controller**
   * `DInput/0/Pro Controller`
@@ -68,6 +71,9 @@
 
 * **Logitech F310**
   * `SDL/0/Controller (Gamepad F310)`
+
+* **Hori PS4 Wired Mini Gamepad**
+  * `SDL/0/HORIPAD mini4r`
 
 * **Wii Remote**
   * `Bluetooth/0/Wii Remote` Connect a Real Wii Remote with [Emulated Controllers](https://wiki.dolphin-emu.org/index.php?title=Configuring_Controllers#Real_Wii_Remote).
