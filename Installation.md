@@ -1,9 +1,9 @@
 ### Contents
-- [Desktop](#Desktop)
-- [Xbox](#Xbox)
-- [Android](#Android)
-- [RetroDECK](#RetroDECK)
-- [EmuDeck](#EmuDeck)
+- [Desktop](#desktop)
+- [Xbox](#xbox)
+- [Android](#android)
+- [RetroDECK](#retrodeck)
+- [EmuDeck](#emudeck)
 
 ## Desktop
 [Dolphin](https://dolphin-emu.org/) for desktop Windows, MacOS and Linux based systems.
