@@ -1,8 +1,8 @@
 
 ## overview
-- [Supported Input Devices](./#supported-input-devices)
-- [Device Request](./#device-request)
-- [DSUClient](./#DSUClient)
+- [Supported Input Devices](./Supported-Input-Devices#supported-input-devices)
+- [Device Request](./Supported-Input-Devices#device-request)
+- [DSUClient](./Supported-Input-Devices#DSUClient)
 
 
 ## Supported Input Devices
