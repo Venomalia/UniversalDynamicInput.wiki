@@ -70,10 +70,12 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Shadow the Hedgehog
 - Shrek SuperSlam
 - Shadow the Hedgehog
+- Sonic Heroes
 - Sonic Mega Collection
 - Sonic Riders
 - Soulcalibur II
 - SpongeBob SquarePants: Lights, Camera, Pants!
+- SpongeBob SquarePants Movie
 - Star Fox Adventures[⁵](#notes)
 - Star Fox Assault
 - Super Mario Strikers
@@ -81,6 +83,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Super Monkey Ball
 - Super Monkey Ball 2
 - Super Smash Bros Melee
+- SSX 3
 - Tak: The Great Juju Challenge
 - Tales of Symphonia
 - Teenage Mutant Ninja Turtles
@@ -112,6 +115,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Donkey Kong Jet Race
 - Dragon Ball Revenge of King Piccolo
 - Dragon Ball Z Budokai Tenkaichi 3
+- Driver: San Francisco
 - Epic Mickey
 - Excite Truck
 - Fatal Frame IV
