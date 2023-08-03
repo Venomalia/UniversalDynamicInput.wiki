@@ -10,11 +10,15 @@
 
 ### Requires
 - At least Dolphin 5.0-12801 recommended **5.0-15214** or [newer](https://dolphin-emu.org/download/), PrimeHack also has support since 1.0.5.
-  > for Linux, you have to [compile Dolphin yourself](https://github.com/dolphin-emu/dolphin/wiki/Building-for-Linux).
+  > for Linux, you have to [compile Dolphin yourself](https://github.com/dolphin-emu/dolphin/wiki/Building-for-Linux) or use a [package](https://wiki.dolphin-emu.org/index.php?title=Installing_Dolphin#Linux).
 
 ### Installation:
 1. Place the **DynamicInputTextures** folder into Dolphin's **Load** directory:
    - You can find the load folder if you navigate in dolphin to `File` > `Open User Folder` and navigate to the `Load` folder.
+   - By default you can also find the load folder under
+      - **Windows:** _`%UserName%\Documents\Dolphin Emulator\Load`_
+      - **Linux:** _`~/.dolphin-emu/Load`_ or _`~/.local/share/dolphin-emu/Load`_ depending on your system
+      - **MacOS:** _`~/Library/Application Support/Dolphin/Load`_
    - The path should now look like this `.\Load\DynamicInputTextures`
 1. Open Dolphin, enter `Graphics` > `Advanced` tab > Check **`Load Custom Textures`**.
 1. The Internal Resolution should be 2 or **more**, enter `Graphics` > `Enhancements` tab > increase **`Internal Resolution`** above 1x.
