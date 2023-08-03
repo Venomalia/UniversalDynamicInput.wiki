@@ -1,7 +1,7 @@
 
 ## overview
 - [Supported Input Devices](./#supported-input-devices)
-- [Device Request](https://github.com/Venomalia/UniversalDynamicInput/issues/new?assignees=&labels=Device+Request&template=device_request.yml)
+- [Device Request](./#device-request)
 - [DSUClient](./#DSUClient)
 
 
@@ -82,7 +82,7 @@
   * `DInput/0/USB GamePad`
 
 ## Device Request
-if your device is not listed you can make a [device request](https://github.com/Venomalia/UniversalDynamicInput/issues/new/choose).
+if your device is not listed you can make a [device request](https://github.com/Venomalia/UniversalDynamicInput/issues/new/choose) or [contribute](https://github.com/Venomalia/UniversalDynamicInput/wiki/Add-a-Devices) a new  input devices.
 
 ## DSUClient
 If you use a **DSUClient** you have to name them correctly in dolphin.  
