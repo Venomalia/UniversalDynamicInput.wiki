@@ -33,6 +33,8 @@
 - Are custom textures active?
    - Open Dolphin, enter `Graphics` > `Advanced` tab > Check **`Load Custom Textures`**.
 - Is everything installed [correctly](https://github.com/Venomalia/UniversalDynamicInput/wiki/Installation)?
+   - This pack must be placed in the Dolphin's _**Load**_ directory not in the _**Textures**_ folder.  
+     The path should look like this `.\Load\DynamicInputTextures` not `.\Load\Textures\DynamicInputTextures`!
    - then Dolphin will generate the textures under `\Load\Textures\#Generated_<Game Name>`.  
      if the folder exists, please read the section [**I See `?` Buttons**](#i-see--buttons).
 - Are you using controller profiles?
