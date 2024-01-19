@@ -18,7 +18,7 @@
 > This means that your controller is not recognised or the button cannot be assigned.
 - [InputSyntax]( https://wiki.dolphin-emu.org/index.php?title=Input_Syntax) is not possible, only individual buttons are recognised.
 - The controller is not **port_1** for GC or **Wiimote_1** for Wii? Check Controller settings.
-- If you use BetterJoy, DS4Windows or any other **DSUClient** you have to name them [correctly](../wiki/Windows-Supported-Input-Devices#dsuclient).
+- If you use BetterJoy, DS4Windows or any other **DSUClient** you have to name them [correctly](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-Input-Devices#dsuclient).
 - Your device is not [supported](../wiki/Supported-Input-Devices)?
 - You have several controllers?
    - Currently only the first one is supported! Use **"XInput/0/Gamepad"** not **"XInput/1/Gamepad"**
