@@ -25,6 +25,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Dragon Ball Z Sagas
 - Eternal Darkness
 - FIFA 07
+- Final Fantasy Crystal Chronicles
 - Fire Emblem Path of Radiance
 - F-ZERO GX[¹](#notes)
 - GameCube BIOS Menu
@@ -58,6 +59,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Phantasy Star Online 1&2
 - Pikmin 1
 - Pikmin 2[*⁴](#notes)
+- Pitfall: The Lost Expedition
 - Pokemon Box: Ruby and Sapphire
 - Pokemon Colosseum
 - Pokemon XD
@@ -70,10 +72,12 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Shadow the Hedgehog
 - Shrek SuperSlam
 - Shadow the Hedgehog
+- Sonic Adventure DX
 - Sonic Heroes
 - Sonic Mega Collection
 - Sonic Riders
 - Soulcalibur II
+- Spider-man 2
 - SpongeBob SquarePants: Lights, Camera, Pants!
 - SpongeBob SquarePants Movie
 - Star Fox Adventures[⁵](#notes)
@@ -126,6 +130,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Fragile Dreams
 - Kirby's Epic Yarn
 - Kirby's Return to Dreamland
+- LEGO The Lord of the Rings
 - Looney Tunes Acme Arsenal[² ³](#notes)
 - MX vs. ATV Untamed
 - Mario Kart Wii[¹](#notes)
@@ -142,6 +147,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Pandora's Tower
 - Pikmin 1
 - Pikmin 2[⁴](#notes)
+- Pitfall: The Big Adventure
 - Punch Out
 - Rabbids Go Home
 - Rayman Origins
