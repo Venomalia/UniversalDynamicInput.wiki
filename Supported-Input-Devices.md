@@ -16,6 +16,7 @@
   * `XInput/0/Gamepad`
 
 * **X-Box One / X-Box One S**
+  * `XInput/0/Gamepad`
   * `WGInput/0/Xbox One Game Controller`
   * `SDL/0/Xbox One S Controller`
   * `evdev/0/Microsoft X-Box One pad`
@@ -23,14 +24,20 @@
   * `evdev/0/Xbox Wireless Controller` via bluetooth.
 
 * **Xbox Series X**
+  * `XInput/0/Gamepad`
   * `SDL/0/Xbox Series X Controller`
   * `DInput/0/Bluetooth LE...`
+
+* **Xbox Elite Series 2 Controller **
+  * `XInput/0/Gamepad`
+  * `SDL/0/Xbox One Elite 2 Controlle`
 
 * **DualShock 3,4,5 (DualSense)**
   * `evdev/0/Sony Interactive Entertainment Wireless Controller`
   * `evdev/0/Wireless Controller` via bluetooth
   * `DInput/0/Wireless Controller` via bluetooth
   * `DSUClient/0/DualShock4` requires a [DSUClient](./#dsuclient).
+  * `SDL/0/Nefarius Software Solutions e.U. DS3 Compatible HID Device` [Nefarious DS3 Drive](https://github.com/nefarius/DsHidMini)
 
 * **DualShock 4 (DualSense)**
   * `SDL/0/PS4 Controller`
@@ -38,6 +45,7 @@
 * **DualShock 5 (DualSense)**
   * `SDL/0/PS5 Controller`
   * `SDL/0/DualSense Wireless Controller`
+  * `evdev/0/Sony Interactive Entertainment DualSense Wireless Controller`
 
 * **Switch Pro controller**
   * `DInput/0/Pro Controller`
@@ -52,6 +60,7 @@
 
 * **Steam Deck**
   * `evdev/0/Microsoft X-Box 360 pad 0`
+  * `SDL/0/Steam Virtual Gamepad`
 
 * **Twin USB Gamepad PS2 adapter**
   * `DInput/0/Twin USB Joystick`
@@ -65,12 +74,16 @@
 
 * **8BitDo Pro 2**
   * `evdev/0/8BitDo Pro 2`
+  * `SDL/0/(8bitDo Pro 2 Wired Controller)`
 
 * **Logitech F710**
   * `SDL/0/Logitech Gamepad F710`
 
 * **Logitech F310**
   * `SDL/0/Controller (Gamepad F310)`
+
+* **Logitech Dual Action**
+  * `SDL/0/Logitech Dual Action`
 
 * **Hori PS4 Wired Mini Gamepad**
   * `SDL/0/HORIPAD mini4r`
