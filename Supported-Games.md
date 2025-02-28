@@ -38,7 +38,9 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Harvest Moon Another Proud Life
 - Harvest Moon Another Wonderful Life
 - Kirby Air Ride[⁵](#notes)
+- Kirby Air Ride Hack Pack (Hack)[⁵](#notes)
 - Looney Tunes Acme Arsenal
+- Lost Kingdoms
 - Luigis Mansion
 - Mario Golf Toadstool Tour
 - Mario Kart Double Dash
@@ -114,6 +116,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Beat the Beat: Rhythm Paradise
 - Boom Street
 - Castlevania Judgment
+- Chibi-Robo
 - Dokapon Kingdom
 - DK Country Returns
 - Donkey Kong Jet Race
@@ -132,6 +135,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Kirby's Return to Dreamland
 - LEGO The Lord of the Rings
 - Looney Tunes Acme Arsenal[² ³](#notes)
+- Lost in Shadow
 - MX vs. ATV Untamed
 - Mario Kart Wii[¹](#notes)
 - Mario Party 8
