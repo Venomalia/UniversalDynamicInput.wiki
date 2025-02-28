@@ -15,6 +15,11 @@
 * **any XInput device**
   * `XInput/0/Gamepad`
 
+* **X-Box 360**
+  * `SDL/0/Xbox 360 Controller`
+  * `SDL/0/Controller (Xbox 360 Wireless Receiver for Windows)`
+  * `evdev/0/Microsoft X-Box 360 pad 0`
+
 * **X-Box One / X-Box One S**
   * `XInput/0/Gamepad`
   * `WGInput/0/Xbox One Game Controller`
@@ -27,6 +32,9 @@
   * `XInput/0/Gamepad`
   * `SDL/0/Xbox Series X Controller`
   * `DInput/0/Bluetooth LE...`
+
+* **Microsoft Xbox Series S|X**
+  * `evdev/0/Microsoft Xbox Series S|X Controller`
 
 * **Xbox Elite Series 2 Controller **
   * `XInput/0/Gamepad`
@@ -59,10 +67,12 @@
   * `DSUClient/1/BetterJoy` requires a [DSUClient](./#dsuclient).
 
 * **Steam Deck**
-  * `evdev/0/Microsoft X-Box 360 pad 0`
+  * `SteamDeck/0/Steam Deck`
   * `SDL/0/Steam Virtual Gamepad`
+  * `evdev/0/Microsoft X-Box 360 pad 0`
 
 * **Twin USB Gamepad PS2 adapter**
+  * `SDL/0/Twin USB PS2 Adapter`
   * `DInput/0/Twin USB Joystick`
 
 * **Stadia Controller**
@@ -76,6 +86,10 @@
   * `evdev/0/8BitDo Pro 2`
   * `SDL/0/(8bitDo Pro 2 Wired Controller)`
 
+* **8BitDo Ultimate 2C Wireless**
+  * `SDL/0/8BitDo Ultimate 2C Wireless`
+  * `evdev/0/8BitDo Ultimate 2C Wireless`
+
 * **Logitech F710**
   * `SDL/0/Logitech Gamepad F710`
 
@@ -86,7 +100,7 @@
   * `SDL/0/Logitech Dual Action`
 
 * **Hori PS4 Wired Mini Gamepad**
-  * `SDL/0/HORIPAD mini4r`
+  * `SDL/0/HORIPAD mini4`
 
 * **Wii Remote**
   * `Bluetooth/0/Wii Remote` Connect a Real Wii Remote with [Emulated Controllers](https://wiki.dolphin-emu.org/index.php?title=Configuring_Controllers#Real_Wii_Remote).
