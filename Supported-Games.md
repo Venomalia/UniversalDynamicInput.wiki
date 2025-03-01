@@ -38,7 +38,6 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Harvest Moon Another Proud Life
 - Harvest Moon Another Wonderful Life
 - Kirby Air Ride[⁵](#notes)
-- Kirby Air Ride Hack Pack (Hack)[⁵](#notes)
 - Looney Tunes Acme Arsenal
 - Lost Kingdoms
 - Luigis Mansion
@@ -108,6 +107,7 @@ The most packages are version neutral and support the **PAL**, **NTSC-U** and **
 - Zelda Ocarina of Time & Master Quest
 - Zelda Twilight Princess
 - Zelda Wind Waker
+- [Hack] Kirby Air Ride Hack Pack [⁵](#notes)
 
 ## Wii
 - Avatar The Last Airbender
