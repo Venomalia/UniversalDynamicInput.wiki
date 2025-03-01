@@ -87,10 +87,10 @@ These templates are intended to be used with the  [Device Request](https://githu
 "`Thumb R`": " =
 "`Shoulder R`" =
 "`Trigger R`" =
-"`Hat 0 E`" =
-"`Hat 0 N`" =
-"`Hat 0 S`" =
-"`Hat 0 W`" =
+"`Pad N`" =
+"`Pad E`" =
+"`Pad S`" =
+"`Pad W`" =
 "Back": " =
 "Start": " =
 "Guide": " =
