@@ -3,7 +3,7 @@
 - [Xbox](#xbox)
 - [Android](#android)
 - [RetroDECK](#retrodeck)
-- [EmuDeck](#emudeck)
+- [Flatpak](#flatpak)
 
 ## Desktop
 [Dolphin](https://dolphin-emu.org/) for desktop Windows, MacOS and Linux based systems.
@@ -14,15 +14,19 @@
 
 ### Installation:
 1. Place the **DynamicInputTextures** folder into Dolphin's **Load** directory:
-   - You can find the load folder if you navigate in dolphin to `File` > `Open User Folder` and navigate to the `Load` folder.
-   - By default you can also find the load folder under
-      - **Windows:** _`%UserName%\Documents\Dolphin Emulator\Load`_
-      - **Linux:** _`~/.dolphin-emu/Load`_ or _`~/.local/share/dolphin-emu/Load`_ depending on your system
-      - **MacOS:** _`~/Library/Application Support/Dolphin/Load`_
-   - The path should now look like this `.\Load\DynamicInputTextures`
-1. Open Dolphin, enter `Graphics` > `Advanced` tab > Check **`Load Custom Textures`**.
-1. The Internal Resolution should be 2 or **more**, enter `Graphics` > `Enhancements` tab > increase **`Internal Resolution`** above 1x.
-1. As soon as you start a [supported game](../wiki/Supported-Games), Dolphin will generate and load the new button textures.  
+    - You can find the load folder if you navigate in dolphin to `File` > `Open User Folder` and navigate to the `Load` folder.
+    - By default you can also find the load folder under
+        - **Windows:** _`%UserName%\Documents\Dolphin Emulator\Load`_
+        - **Linux:**
+            - AppImage or distro package: 
+                - _`~/.dolphin-emu/Load`_ or _`~/.local/share/dolphin-emu/Load`_ depending on your system
+            - Flatpak:
+                - `~/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/Load`
+        - **MacOS:** _`~/Library/Application Support/Dolphin/Load`_
+    - The path should now look like this `.\Load\DynamicInputTextures`
+2. Open Dolphin, enter `Graphics` > `Advanced` tab > Check **`Load Custom Textures`**.
+3. The Internal Resolution should be 2 or **more**, enter `Graphics` > `Enhancements` tab > increase **`Internal Resolution`** above 1x.
+4. As soon as you start a [supported game](../wiki/Supported-Games), Dolphin will generate and load the new button textures.  
     > If you have any problems take a look at our [troubleshooting](../wiki/Problem-solving#troubleshooting) guide.
 
 ### Clone 
@@ -33,11 +37,11 @@ It is also possible to [clone](https://git-scm.com/docs/git-clone) this reposito
 
 ### Installation:
 1. Place the **DynamicInputTextures** folder into Dolphin's **Load** directory,
-   - You can find the load folder on your Xbox Usb drive at `Dolphin\Load`
-   - The path should now look like this `Dolphin\Load\DynamicInputTextures`
-1. Open Dolphin, Press Start to open the settings > `Advanced` > Check `Load Custom Textures`.
-1. The Internal Resolution should be 2 or **more**, `Graphics` > increase **`Internal Resolution`** above 1x.
-1. As soon as you start a [supported game](../wiki/Supported-Games), Dolphin will generate and load the new button textures.  
+    - You can find the load folder on your Xbox Usb drive at `Dolphin\Load`
+    - The path should now look like this `Dolphin\Load\DynamicInputTextures`
+2. Open Dolphin, Press Start to open the settings > `Advanced` > Check `Load Custom Textures`.
+3. The Internal Resolution should be 2 or **more**, `Graphics` > increase **`Internal Resolution`** above 1x.
+4. As soon as you start a [supported game](../wiki/Supported-Games), Dolphin will generate and load the new button textures.  
     > If you have any problems take a look at our [troubleshooting](../wiki/Problem-solving#troubleshooting) guide.
 
 ## RetroDECK
@@ -46,20 +50,23 @@ It is also possible to [clone](https://git-scm.com/docs/git-clone) this reposito
 ### Requires
 - At least Retrodeck [v0.7.0b](https://www.reddit.com/r/RetroDeck/comments/149emqm/retrodeck_amazing_aozora_v070b_released/)
 
-### Installation:
+### Installation
 Since v0.7.0b RetroDECK has an option to automatically install Universial Dynamic Input Textures for Dolphin.
 
-## EmuDeck
-[EmuDeck](https://www.emudeck.com/) for SteamOS. 
+## Flatpak
 
-### Installation:
-1. Place the **DynamicInputTextures** folder into Dolphin's **Load** directory,
-   - You can find the load folder if you navigate in dolphin to `File` > `Open User Folder` and navigate to the `Load` folder.
-   - The path should now look like this `.\Load\DynamicInputTextures`
-1. Open Dolphin, enter `Graphics` > `Advanced` tab > Check **`Load Custom Textures`**.
-1. The Internal Resolution should be 2 or **more**, enter `Graphics` > `Enhancements` tab > increase **`Internal Resolution`** above 1x.
-1. As soon as you start a [supported game](../wiki/Supported-Games), Dolphin will generate and load the new button textures.  
-    > If you have any problems take a look at our [troubleshooting](../wiki/Problem-solving#troubleshooting) guide.
+This section also applies to the Dolphin version installed by [EmuDeck](https://www.emudeck.com/) for SteamOS. 
+
+### Installation
+
+1. Place the `DynamicInputTextures` folder into Dolphin's `Load` directory,
+    - To find the load folder, open Dolphin, click `File` > `Open User Folder` and navigate to the `Load` folder.
+    - The path will be `$HOME/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/Load`
+    - If the `Load` folder does not exist, create a `Load` folder in the `$HOME/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu` folder.
+2. Open Dolphin, click `Graphics` > `Advanced` tab > Check **`Load Custom Textures`**.
+3. The Internal Resolution should be 2 or **more**. To adjust this setting, click `Graphics` > `Enhancements` tab > increase **`Internal Resolution`** above 1x.
+4. As soon as you start a [supported game](../wiki/Supported-Games), Dolphin will generate and load the new button textures.  
+    - If you have any problems take a look at our [troubleshooting](../wiki/Problem-solving#troubleshooting) guide.
 
 ## Android:
-Dolphin for Android based systems a not supported and not planned.
+Dolphin for Android based systems are **not supported** and not planned.
