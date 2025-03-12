@@ -10,7 +10,7 @@
 
 ### Requires
 - At least Dolphin 5.0-12801 recommended **5.0-15214** or [newer](https://dolphin-emu.org/download/), PrimeHack also has support since 1.0.5.
-  > for Linux, you have to [compile Dolphin yourself](https://github.com/dolphin-emu/dolphin/wiki/Building-for-Linux) or use a [package](https://wiki.dolphin-emu.org/index.php?title=Installing_Dolphin#Linux).
+  > For Linux, you have to [compile Dolphin yourself](https://github.com/dolphin-emu/dolphin/wiki/Building-for-Linux) or use a [package](https://wiki.dolphin-emu.org/index.php?title=Installing_Dolphin#Linux). For Linux specifically, with Dolphin 2412 and above, an official Flatpak is available. For more information, see [https://dolphin-emu.org/blog/2024/12/02/dolphin-progress-report-release-2412/#2409-260-add-manifest-for-building-as-a-flatpak-by-cpba](https://dolphin-emu.org/blog/2024/12/02/dolphin-progress-report-release-2412/#2409-260-add-manifest-for-building-as-a-flatpak-by-cpba).
 
 ### Installation:
 1. Place the **DynamicInputTextures** folder into Dolphin's **Load** directory:
