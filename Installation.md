@@ -20,8 +20,10 @@
         - **Linux:**
             - AppImage or distro package: 
                 - _`~/.dolphin-emu/Load`_ or _`~/.local/share/dolphin-emu/Load`_ depending on your system
-            - Flatpak:
+            - Dolphin Flatpak:
                 - `~/.var/app/org.DolphinEmu.dolphin-emu/data/dolphin-emu/Load`
+            - PrimeHack Flatpak:
+                - `~/.var/app/io.github.shiiion.primehack/data/dolphin-emu/Load`
         - **MacOS:** _`~/Library/Application Support/Dolphin/Load`_
     - The path should now look like this `.\Load\DynamicInputTextures`
 2. Open Dolphin, enter `Graphics` > `Advanced` tab > Check **`Load Custom Textures`**.
