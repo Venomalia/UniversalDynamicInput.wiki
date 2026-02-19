@@ -103,6 +103,7 @@
   * `SDL/0/(8BitDo Ultimate wireless Controller for PC)`
 
 * **8BitDo Ultimate 2 Bluetooth**
+  * `SDL/0/8BitDo UM 2 Receiver`
   * `SDL/0/Controller (8BitDo UM 2 Receiver)`
 
 * **8BitDo Ultimate Mobile Gaming Controller**
