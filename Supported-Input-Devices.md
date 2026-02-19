@@ -37,7 +37,7 @@
 * **Microsoft Xbox Series S|X**
   * `evdev/0/Microsoft Xbox Series S|X Controller`
 
-* **Xbox Elite Series 2 Controller **
+* **Xbox Elite Series 2 Controller**
   * `XInput/0/Gamepad`
   * `SDL/0/Xbox One Elite 2 Controlle`
 
@@ -47,6 +47,7 @@
   * `DInput/0/Wireless Controller` via bluetooth
   * `DSUClient/0/DualShock4` requires a [DSUClient](./#dsuclient).
   * `SDL/0/Nefarius Software Solutions e.U. DS3 Compatible HID Device` [Nefarious DS3 Drive](https://github.com/nefarius/DsHidMini)
+  * `DInput/0/DS3 Compatible HID Device` [Nefarious DS3 Drive](https://github.com/nefarius/DsHidMini)
 
 * **DualShock 4 (DualSense)**
   * `SDL/0/PS4 Controller`
@@ -66,9 +67,6 @@
   * `SDL/0/Switch Pro Controller`
   * `DSUClient/0/BetterJoy` requires a [DSUClient](./#dsuclient).
   * `DInput/0/Core (Plus) Wired Controller PowerA` from PowerA.
-
-* **[DsHidMini](https://github.com/nefarius/DsHidMini)**
-  * `DInput/0/DS3 Compatible HID Device`
 
 * **Switch Joy-con**
   * `SDL/0/Nintendo Switch Joy-Con (L/R)` via bluetooth.
