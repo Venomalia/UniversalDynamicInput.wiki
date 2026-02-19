@@ -71,4 +71,14 @@ This section also applies to the Dolphin version installed by [EmuDeck](https://
     - If you have any problems take a look at our [troubleshooting](../wiki/Problem-solving#troubleshooting) guide.
 
 ## Android:
-Dolphin for Android based systems are **not supported** and not planned.
+[Dolphin](https://play.google.com/store/apps/details?id=org.dolphinemu.dolphinemu&hl=en-US) for Android.
+
+Installation:
+
+1. Place the DynamicInputTextures folder into Dolphin's Load directory,
+    - You can find the load folder on your device storage at `Android/Data/org.dolphinemu.dolphinemu/Files/Load`
+    - The path should now look like this `Android/Data/org.dolphinemu.dolphinemu/Files/Load\DynamicInputTextures`
+2. Open Dolphin, Press Start to open the settings > Advanced > Check Load Custom Textures.
+3. The Internal Resolution should be 2 or more, Graphics > increase Internal Resolution above 1x.
+4. As soon as you start a [supported game](https://github.com/Venomalia/UniversalDynamicInput/wiki/Supported-Games), Dolphin will generate and load the new button textures.
+    - If you have any problems take a look at our [troubleshooting](../wiki/Problem-solving#troubleshooting) guide.
