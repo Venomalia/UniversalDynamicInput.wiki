@@ -27,6 +27,7 @@
   * `evdev/0/Microsoft X-Box One pad`
   * `evdev/0/Microsoft X-Box One S pad`
   * `evdev/0/Xbox Wireless Controller` via bluetooth.
+  * `Android/1/Xbox Wireless Controller`
 
 * **Xbox Series X**
   * `XInput/0/Gamepad`
@@ -55,6 +56,10 @@
   * `SDL/0/DualSense Wireless Controller`
   * `evdev/0/Sony Interactive Entertainment DualSense Wireless Controller`
 
+* **DualSense Edge**
+  * `SDL/0/Dualsense Edge Wireless Controller`
+  * `evdev/0/Sony Interactive Entertainment Dualsense Edge Wireless Controlle`
+
 * **Switch Pro controller**
   * `DInput/0/Pro Controller`
   * `DInput/0/Wireless Gamepad` via bluetooth.
@@ -62,9 +67,15 @@
   * `DSUClient/0/BetterJoy` requires a [DSUClient](./#dsuclient).
   * `DInput/0/Core (Plus) Wired Controller PowerA` from PowerA.
 
+* **[DsHidMini](https://github.com/nefarius/DsHidMini)**
+  * `DInput/0/DS3 Compatible HID Device`
+
 * **Switch Joy-con**
   * `SDL/0/Nintendo Switch Joy-Con (L/R)` via bluetooth.
   * `DSUClient/1/BetterJoy` requires a [DSUClient](./#dsuclient).
+
+* **Steam Controller**
+  * `SDL/0/Steam Controller`
 
 * **Steam Deck**
   * `SteamDeck/0/Steam Deck`
@@ -86,9 +97,25 @@
   * `evdev/0/8BitDo Pro 2`
   * `SDL/0/(8bitDo Pro 2 Wired Controller)`
 
+* **8BitDo Ultimate Wireless**
+  * `SDL/0/8BitDo Ultimate Wireless / Pro 2 Wired Controller`
+  * `evdev/0/8BitDo Ultimate Wireless / Pro 2 Wired Controller`
+
+* **8BitDo Ultimate 2.4G Wireless Controller**
+  * `SDL/0/(8BitDo Ultimate wireless Controller for PC)`
+
+* **8BitDo Ultimate 2 Bluetooth**
+  * `SDL/0/Controller (8BitDo UM 2 Receiver)`
+
+* **8BitDo Ultimate Mobile Gaming Controller**
+  * `Android/1/8BitDo Ultimate MG`
+
 * **8BitDo Ultimate 2C Wireless**
   * `SDL/0/8BitDo Ultimate 2C Wireless`
   * `evdev/0/8BitDo Ultimate 2C Wireless`
+
+* **Lenovo Legion Go S**
+  * `SDL/0/Lenovo Legion Go S Controller`
 
 * **Logitech F710**
   * `SDL/0/Logitech Gamepad F710`
@@ -101,6 +128,9 @@
 
 * **Hori PS4 Wired Mini Gamepad**
   * `SDL/0/HORIPAD mini4`
+
+* **Retroid Pocket 5**
+  * `Android/1/Xbox Wireless Controller`
 
 * **Wii Remote**
   * `Bluetooth/0/Wii Remote` Connect a Real Wii Remote with [Emulated Controllers](https://wiki.dolphin-emu.org/index.php?title=Configuring_Controllers#Real_Wii_Remote).
